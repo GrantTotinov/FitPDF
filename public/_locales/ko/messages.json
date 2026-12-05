@@ -1,0 +1,306 @@
+{
+  "extName": {
+    "message": "FitPDF: JPG를 PDF로, PDF 합치기, PDF를 KB 단위로 압축 (오프라인)"
+  },
+  "extDescription": {
+    "message": "사진으로 PDF 만들기, PDF 합치기, PDF를 200KB 같은 정확한 크기로 압축하기. 오프라인으로 작동하며 파일을 업로드하지 않습니다."
+  },
+  "tagline": {
+    "message": "파일은 이 컴퓨터에만 있습니다. 아무것도 업로드되지 않습니다."
+  },
+  "toolsLabel": {
+    "message": "도구"
+  },
+  "toolPhotos": {
+    "message": "사진을 PDF로"
+  },
+  "toolMerge": {
+    "message": "PDF 합치기"
+  },
+  "toolCompress": {
+    "message": "PDF 압축"
+  },
+  "photosHint": {
+    "message": "사진을 추가하고 순서를 정한 뒤 하나의 PDF로 저장하세요."
+  },
+  "photosDrop": {
+    "message": "여기에 사진을 끌어다 놓거나"
+  },
+  "photosChoose": {
+    "message": "사진 선택"
+  },
+  "mergeHint": {
+    "message": "PDF 파일을 추가하고 페이지를 정리한 뒤 하나의 PDF로 저장하세요. 사진도 추가할 수 있습니다."
+  },
+  "mergeDrop": {
+    "message": "여기에 PDF 파일을 끌어다 놓거나"
+  },
+  "mergeChoose": {
+    "message": "PDF 파일 선택"
+  },
+  "orderHint": {
+    "message": "페이지를 끌어서 순서를 바꾸세요."
+  },
+  "pageSize": {
+    "message": "페이지 크기"
+  },
+  "sizeA4": {
+    "message": "A4"
+  },
+  "sizeLetter": {
+    "message": "레터"
+  },
+  "sizeImage": {
+    "message": "사진과 같게"
+  },
+  "margin": {
+    "message": "여백"
+  },
+  "marginNone": {
+    "message": "없음"
+  },
+  "marginSmall": {
+    "message": "좁게"
+  },
+  "marginLarge": {
+    "message": "넓게"
+  },
+  "makePdf": {
+    "message": "PDF로 저장"
+  },
+  "startOver": {
+    "message": "처음부터 다시"
+  },
+  "rotate": {
+    "message": "회전"
+  },
+  "moveEarlier": {
+    "message": "앞으로 이동"
+  },
+  "moveLater": {
+    "message": "뒤로 이동"
+  },
+  "remove": {
+    "message": "삭제"
+  },
+  "pageLabel": {
+    "message": "$NAME$, $PAGE$페이지",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "report.pdf"
+      },
+      "page": {
+        "content": "$2",
+        "example": "3"
+      }
+    }
+  },
+  "skippedPassword": {
+    "message": "$NAME$ 파일은 비밀번호로 보호되어 있어 추가하지 않았습니다.",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "bank.pdf"
+      }
+    }
+  },
+  "skippedBroken": {
+    "message": "$NAME$ 파일을 열 수 없어 추가하지 않았습니다.",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "photo.heic"
+      }
+    }
+  },
+  "opening": {
+    "message": "$NAME$ 여는 중...",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "report.pdf"
+      }
+    }
+  },
+  "making": {
+    "message": "PDF를 만드는 중..."
+  },
+  "saved": {
+    "message": "$NAME$($SIZE$) 파일을 다운로드 폴더에 저장했습니다.",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "photos.pdf"
+      },
+      "size": {
+        "content": "$2",
+        "example": "2.4 MB"
+      }
+    }
+  },
+  "downloadAgain": {
+    "message": "다시 다운로드"
+  },
+  "makeSmaller": {
+    "message": "더 작은 파일이 필요하세요? 압축하기"
+  },
+  "failed": {
+    "message": "문제가 발생했습니다: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "Invalid PDF structure"
+      }
+    }
+  },
+  "compressHint": {
+    "message": "크기 제한이 있는 업로드 양식에 맞게 PDF를 줄입니다."
+  },
+  "compressDrop": {
+    "message": "여기에 PDF를 끌어다 놓거나"
+  },
+  "compressChoose": {
+    "message": "PDF 선택"
+  },
+  "fileInfo": {
+    "message": "$NAME$: $SIZE$, $PAGES$페이지",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "report.pdf"
+      },
+      "size": {
+        "content": "$2",
+        "example": "2.4 MB"
+      },
+      "pages": {
+        "content": "$3",
+        "example": "12"
+      }
+    }
+  },
+  "targetLabel": {
+    "message": "다음보다 작게"
+  },
+  "targetOther": {
+    "message": "기타"
+  },
+  "targetInvalid": {
+    "message": "10KB 이상의 크기를 입력하세요."
+  },
+  "compress": {
+    "message": "압축"
+  },
+  "stepLossless": {
+    "message": "파일을 더 작게 저장하는 중..."
+  },
+  "stepImages": {
+    "message": "PDF 안의 사진을 줄이는 중..."
+  },
+  "stepPages": {
+    "message": "페이지를 이미지로 바꾸는 중: $PAGES$페이지 중 $PAGE$페이지",
+    "placeholders": {
+      "page": {
+        "content": "$1",
+        "example": "3"
+      },
+      "pages": {
+        "content": "$2",
+        "example": "12"
+      }
+    }
+  },
+  "doneFits": {
+    "message": "완료: $BEFORE$에서 $AFTER$(으)로 줄었습니다.",
+    "placeholders": {
+      "before": {
+        "content": "$1",
+        "example": "2.4 MB"
+      },
+      "after": {
+        "content": "$2",
+        "example": "187 KB"
+      }
+    }
+  },
+  "doneUnchanged": {
+    "message": "이 파일은 $SIZE$로 이미 제한보다 작습니다. 할 일이 없습니다.",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "150 KB"
+      }
+    }
+  },
+  "doneTooBig": {
+    "message": "$TARGET$ 미만으로 줄이지 못했습니다. 가장 작은 버전은 $SIZE$입니다.",
+    "placeholders": {
+      "target": {
+        "content": "$1",
+        "example": "100 KB"
+      },
+      "size": {
+        "content": "$2",
+        "example": "143 KB"
+      }
+    }
+  },
+  "download": {
+    "message": "다운로드"
+  },
+  "warnPages": {
+    "message": "크기에 맞추기 위해 모든 페이지를 이미지로 저장했습니다. 이제 텍스트를 선택, 검색, 복사할 수 없습니다."
+  },
+  "checkPreview": {
+    "message": "첫 페이지가 여전히 잘 읽히는지 확인하세요:"
+  },
+  "stop": {
+    "message": "중지"
+  },
+  "stopped": {
+    "message": "중지했습니다."
+  },
+  "reviewPrompt": {
+    "message": "FitPDF가 잘 작동하나요?"
+  },
+  "reviewLink": {
+    "message": "리뷰 남기기"
+  },
+  "dismiss": {
+    "message": "닫기"
+  },
+  "supportTitle": {
+    "message": "FitPDF 후원하기"
+  },
+  "supportText": {
+    "message": "FitPDF는 광고와 추적이 없는 무료 오픈소스입니다. 시간을 아끼는 데 도움이 되었다면 개발을 후원할 수 있습니다."
+  },
+  "buyCoffee": {
+    "message": "커피 한 잔 사주기"
+  },
+  "supportLink": {
+    "message": "GitHub에서 후원하기"
+  },
+  "starGithub": {
+    "message": "GitHub에서 별 주기"
+  },
+  "moreFromDeveloper": {
+    "message": "개발자의 다른 확장 프로그램"
+  },
+  "version": {
+    "message": "버전 $VERSION$",
+    "placeholders": {
+      "version": {
+        "content": "$1",
+        "example": "1.0.0"
+      }
+    }
+  },
+  "sourceCode": {
+    "message": "소스 코드"
+  },
+  "reportProblem": {
+    "message": "문제 신고"
+  }
+}

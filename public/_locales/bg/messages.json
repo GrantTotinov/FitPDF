@@ -1,0 +1,306 @@
+{
+  "extName": {
+    "message": "FitPDF: JPG в PDF, обединяване и компресиране на PDF до KB (офлайн)"
+  },
+  "extDescription": {
+    "message": "Направете PDF от снимки, обединете PDF файлове и смалете PDF до точен размер, напр. 200 KB. Работи офлайн, без качване."
+  },
+  "tagline": {
+    "message": "Файловете остават на този компютър. Нищо не се качва."
+  },
+  "toolsLabel": {
+    "message": "Инструменти"
+  },
+  "toolPhotos": {
+    "message": "Снимки в PDF"
+  },
+  "toolMerge": {
+    "message": "Обединяване на PDF"
+  },
+  "toolCompress": {
+    "message": "Компресиране на PDF"
+  },
+  "photosHint": {
+    "message": "Добавете снимки, подредете ги и ги запазете като един PDF."
+  },
+  "photosDrop": {
+    "message": "Пуснете снимки тук или"
+  },
+  "photosChoose": {
+    "message": "Изберете снимки"
+  },
+  "mergeHint": {
+    "message": "Добавете PDF файлове, подредете страниците и ги запазете като един PDF. Можете да добавите и снимки."
+  },
+  "mergeDrop": {
+    "message": "Пуснете PDF файлове тук или"
+  },
+  "mergeChoose": {
+    "message": "Изберете PDF файлове"
+  },
+  "orderHint": {
+    "message": "Плъзнете страниците, за да промените реда."
+  },
+  "pageSize": {
+    "message": "Размер на страницата"
+  },
+  "sizeA4": {
+    "message": "A4"
+  },
+  "sizeLetter": {
+    "message": "Letter (САЩ)"
+  },
+  "sizeImage": {
+    "message": "Като снимката"
+  },
+  "margin": {
+    "message": "Поле"
+  },
+  "marginNone": {
+    "message": "Без"
+  },
+  "marginSmall": {
+    "message": "Малко"
+  },
+  "marginLarge": {
+    "message": "Голямо"
+  },
+  "makePdf": {
+    "message": "Запази като PDF"
+  },
+  "startOver": {
+    "message": "Започни отначало"
+  },
+  "rotate": {
+    "message": "Завърти"
+  },
+  "moveEarlier": {
+    "message": "Премести по-напред"
+  },
+  "moveLater": {
+    "message": "Премести по-назад"
+  },
+  "remove": {
+    "message": "Премахни"
+  },
+  "pageLabel": {
+    "message": "$NAME$, страница $PAGE$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "report.pdf"
+      },
+      "page": {
+        "content": "$2",
+        "example": "3"
+      }
+    }
+  },
+  "skippedPassword": {
+    "message": "$NAME$ е защитен с парола и не беше добавен.",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "bank.pdf"
+      }
+    }
+  },
+  "skippedBroken": {
+    "message": "$NAME$ не може да се отвори и не беше добавен.",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "photo.heic"
+      }
+    }
+  },
+  "opening": {
+    "message": "Отваряне на $NAME$...",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "report.pdf"
+      }
+    }
+  },
+  "making": {
+    "message": "Създаване на PDF..."
+  },
+  "saved": {
+    "message": "$NAME$ ($SIZE$) е запазен в папката за изтегляния.",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "photos.pdf"
+      },
+      "size": {
+        "content": "$2",
+        "example": "2.4 MB"
+      }
+    }
+  },
+  "downloadAgain": {
+    "message": "Изтегли отново"
+  },
+  "makeSmaller": {
+    "message": "Нужен е по-малък файл? Компресирайте го"
+  },
+  "failed": {
+    "message": "Нещо се обърка: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "Invalid PDF structure"
+      }
+    }
+  },
+  "compressHint": {
+    "message": "Смалете PDF, за да мине през формуляр за качване с ограничение на размера."
+  },
+  "compressDrop": {
+    "message": "Пуснете PDF тук или"
+  },
+  "compressChoose": {
+    "message": "Изберете PDF"
+  },
+  "fileInfo": {
+    "message": "$NAME$: $SIZE$, страници: $PAGES$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "report.pdf"
+      },
+      "size": {
+        "content": "$2",
+        "example": "2.4 MB"
+      },
+      "pages": {
+        "content": "$3",
+        "example": "12"
+      }
+    }
+  },
+  "targetLabel": {
+    "message": "Да е по-малък от"
+  },
+  "targetOther": {
+    "message": "Друг"
+  },
+  "targetInvalid": {
+    "message": "Въведете размер от поне 10 KB."
+  },
+  "compress": {
+    "message": "Компресирай"
+  },
+  "stepLossless": {
+    "message": "Файлът се записва по-компактно..."
+  },
+  "stepImages": {
+    "message": "Снимките в PDF се смаляват..."
+  },
+  "stepPages": {
+    "message": "Страниците стават картинки: страница $PAGE$ от $PAGES$",
+    "placeholders": {
+      "page": {
+        "content": "$1",
+        "example": "3"
+      },
+      "pages": {
+        "content": "$2",
+        "example": "12"
+      }
+    }
+  },
+  "doneFits": {
+    "message": "Готово: $BEFORE$ вече е $AFTER$.",
+    "placeholders": {
+      "before": {
+        "content": "$1",
+        "example": "2.4 MB"
+      },
+      "after": {
+        "content": "$2",
+        "example": "187 KB"
+      }
+    }
+  },
+  "doneUnchanged": {
+    "message": "Файлът е $SIZE$, вече е под ограничението. Няма какво да се прави.",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "150 KB"
+      }
+    }
+  },
+  "doneTooBig": {
+    "message": "Не стана по-малък от $TARGET$. Най-малкият възможен вариант е $SIZE$.",
+    "placeholders": {
+      "target": {
+        "content": "$1",
+        "example": "100 KB"
+      },
+      "size": {
+        "content": "$2",
+        "example": "143 KB"
+      }
+    }
+  },
+  "download": {
+    "message": "Изтегли"
+  },
+  "warnPages": {
+    "message": "За да се събере, всяка страница е запазена като картинка. Текстът вече не може да се маркира, търси или копира."
+  },
+  "checkPreview": {
+    "message": "Проверете дали първата страница се чете добре:"
+  },
+  "stop": {
+    "message": "Спри"
+  },
+  "stopped": {
+    "message": "Спряно."
+  },
+  "reviewPrompt": {
+    "message": "Полезен ли ви е FitPDF?"
+  },
+  "reviewLink": {
+    "message": "Напишете отзив"
+  },
+  "dismiss": {
+    "message": "Затвори"
+  },
+  "supportTitle": {
+    "message": "Подкрепете FitPDF"
+  },
+  "supportText": {
+    "message": "FitPDF е безплатен и с отворен код, без реклами и без проследяване. Ако ви спестява време, можете да подкрепите разработката му."
+  },
+  "buyCoffee": {
+    "message": "Почерпи ме кафе"
+  },
+  "supportLink": {
+    "message": "Спонсорирайте в GitHub"
+  },
+  "starGithub": {
+    "message": "Звезда в GitHub"
+  },
+  "moreFromDeveloper": {
+    "message": "Още от разработчика"
+  },
+  "version": {
+    "message": "Версия $VERSION$",
+    "placeholders": {
+      "version": {
+        "content": "$1",
+        "example": "1.0.0"
+      }
+    }
+  },
+  "sourceCode": {
+    "message": "Изходен код"
+  },
+  "reportProblem": {
+    "message": "Съобщи за проблем"
+  }
+}

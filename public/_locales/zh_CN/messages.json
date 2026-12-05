@@ -1,0 +1,306 @@
+{
+  "extName": {
+    "message": "FitPDF：JPG 转 PDF、合并 PDF、PDF 压缩到指定 KB（离线）"
+  },
+  "extDescription": {
+    "message": "用照片制作 PDF、合并 PDF，并把 PDF 压缩到精确大小，例如 200 KB。离线运行，文件绝不上传。"
+  },
+  "tagline": {
+    "message": "文件留在这台电脑上，不会上传任何内容。"
+  },
+  "toolsLabel": {
+    "message": "工具"
+  },
+  "toolPhotos": {
+    "message": "照片转 PDF"
+  },
+  "toolMerge": {
+    "message": "合并 PDF"
+  },
+  "toolCompress": {
+    "message": "压缩 PDF"
+  },
+  "photosHint": {
+    "message": "添加照片，排好顺序，然后保存为一个 PDF。"
+  },
+  "photosDrop": {
+    "message": "将照片拖放到这里，或"
+  },
+  "photosChoose": {
+    "message": "选择照片"
+  },
+  "mergeHint": {
+    "message": "添加 PDF 文件，整理页面，然后保存为一个 PDF。也可以添加照片。"
+  },
+  "mergeDrop": {
+    "message": "将 PDF 文件拖放到这里，或"
+  },
+  "mergeChoose": {
+    "message": "选择 PDF 文件"
+  },
+  "orderHint": {
+    "message": "拖动页面即可调整顺序。"
+  },
+  "pageSize": {
+    "message": "页面大小"
+  },
+  "sizeA4": {
+    "message": "A4"
+  },
+  "sizeLetter": {
+    "message": "Letter（美国）"
+  },
+  "sizeImage": {
+    "message": "与照片相同"
+  },
+  "margin": {
+    "message": "页边距"
+  },
+  "marginNone": {
+    "message": "无"
+  },
+  "marginSmall": {
+    "message": "小"
+  },
+  "marginLarge": {
+    "message": "大"
+  },
+  "makePdf": {
+    "message": "保存为 PDF"
+  },
+  "startOver": {
+    "message": "重新开始"
+  },
+  "rotate": {
+    "message": "旋转"
+  },
+  "moveEarlier": {
+    "message": "前移"
+  },
+  "moveLater": {
+    "message": "后移"
+  },
+  "remove": {
+    "message": "删除"
+  },
+  "pageLabel": {
+    "message": "$NAME$，第 $PAGE$ 页",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "report.pdf"
+      },
+      "page": {
+        "content": "$2",
+        "example": "3"
+      }
+    }
+  },
+  "skippedPassword": {
+    "message": "$NAME$ 受密码保护，未添加。",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "bank.pdf"
+      }
+    }
+  },
+  "skippedBroken": {
+    "message": "无法打开 $NAME$，未添加。",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "photo.heic"
+      }
+    }
+  },
+  "opening": {
+    "message": "正在打开 $NAME$...",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "report.pdf"
+      }
+    }
+  },
+  "making": {
+    "message": "正在生成 PDF..."
+  },
+  "saved": {
+    "message": "已将 $NAME$（$SIZE$）保存到下载文件夹。",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "photos.pdf"
+      },
+      "size": {
+        "content": "$2",
+        "example": "2.4 MB"
+      }
+    }
+  },
+  "downloadAgain": {
+    "message": "再次下载"
+  },
+  "makeSmaller": {
+    "message": "需要更小的文件？压缩它"
+  },
+  "failed": {
+    "message": "出错了：$ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "Invalid PDF structure"
+      }
+    }
+  },
+  "compressHint": {
+    "message": "把 PDF 压缩到足够小，以便上传到有大小限制的表单。"
+  },
+  "compressDrop": {
+    "message": "将 PDF 拖放到这里，或"
+  },
+  "compressChoose": {
+    "message": "选择 PDF"
+  },
+  "fileInfo": {
+    "message": "$NAME$：$SIZE$，共 $PAGES$ 页",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "report.pdf"
+      },
+      "size": {
+        "content": "$2",
+        "example": "2.4 MB"
+      },
+      "pages": {
+        "content": "$3",
+        "example": "12"
+      }
+    }
+  },
+  "targetLabel": {
+    "message": "压缩到小于"
+  },
+  "targetOther": {
+    "message": "其他"
+  },
+  "targetInvalid": {
+    "message": "请输入至少 10 KB 的大小。"
+  },
+  "compress": {
+    "message": "压缩"
+  },
+  "stepLossless": {
+    "message": "正在更紧凑地保存文件..."
+  },
+  "stepImages": {
+    "message": "正在缩小 PDF 中的照片..."
+  },
+  "stepPages": {
+    "message": "正在将页面转为图片：第 $PAGE$ 页，共 $PAGES$ 页",
+    "placeholders": {
+      "page": {
+        "content": "$1",
+        "example": "3"
+      },
+      "pages": {
+        "content": "$2",
+        "example": "12"
+      }
+    }
+  },
+  "doneFits": {
+    "message": "完成：$BEFORE$ 已缩小为 $AFTER$。",
+    "placeholders": {
+      "before": {
+        "content": "$1",
+        "example": "2.4 MB"
+      },
+      "after": {
+        "content": "$2",
+        "example": "187 KB"
+      }
+    }
+  },
+  "doneUnchanged": {
+    "message": "该文件为 $SIZE$，已低于限制，无需处理。",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "150 KB"
+      }
+    }
+  },
+  "doneTooBig": {
+    "message": "无法压缩到 $TARGET$ 以下。最小版本为 $SIZE$。",
+    "placeholders": {
+      "target": {
+        "content": "$1",
+        "example": "100 KB"
+      },
+      "size": {
+        "content": "$2",
+        "example": "143 KB"
+      }
+    }
+  },
+  "download": {
+    "message": "下载"
+  },
+  "warnPages": {
+    "message": "为了符合大小，每一页都已保存为图片。文本将无法再选择、搜索或复制。"
+  },
+  "checkPreview": {
+    "message": "请检查第一页是否仍然清晰易读："
+  },
+  "stop": {
+    "message": "停止"
+  },
+  "stopped": {
+    "message": "已停止。"
+  },
+  "reviewPrompt": {
+    "message": "FitPDF 好用吗？"
+  },
+  "reviewLink": {
+    "message": "留下评价"
+  },
+  "dismiss": {
+    "message": "关闭"
+  },
+  "supportTitle": {
+    "message": "支持 FitPDF"
+  },
+  "supportText": {
+    "message": "FitPDF 免费且开源，没有广告，也不跟踪。如果它为您节省了时间，欢迎支持开发。"
+  },
+  "buyCoffee": {
+    "message": "请我喝杯咖啡"
+  },
+  "supportLink": {
+    "message": "在 GitHub 上赞助"
+  },
+  "starGithub": {
+    "message": "在 GitHub 上加星"
+  },
+  "moreFromDeveloper": {
+    "message": "开发者的其他作品"
+  },
+  "version": {
+    "message": "版本 $VERSION$",
+    "placeholders": {
+      "version": {
+        "content": "$1",
+        "example": "1.0.0"
+      }
+    }
+  },
+  "sourceCode": {
+    "message": "源代码"
+  },
+  "reportProblem": {
+    "message": "报告问题"
+  }
+}

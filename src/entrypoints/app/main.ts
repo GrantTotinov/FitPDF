@@ -19,6 +19,7 @@ import { createBuilder } from './builder';
 import { createCompressor } from './compressor';
 import './style.css';
 
+document.documentElement.lang = browser.i18n.getUILanguage();
 localize();
 document.querySelector('nav')!.setAttribute('aria-label', t('toolsLabel'));
 const byId = <T extends HTMLElement = HTMLElement>(id: string) => document.getElementById(id) as T;

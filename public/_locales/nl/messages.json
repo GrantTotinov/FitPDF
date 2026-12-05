@@ -1,0 +1,306 @@
+{
+  "extName": {
+    "message": "FitPDF: JPG naar PDF, PDF samenvoegen en PDF comprimeren tot KB (offline)"
+  },
+  "extDescription": {
+    "message": "Maak een PDF van foto's, voeg PDF's samen en comprimeer een PDF tot een exacte grootte, zoals 200 KB. Offline, zonder uploaden."
+  },
+  "tagline": {
+    "message": "Je bestanden blijven op deze computer. Er wordt niets geüpload."
+  },
+  "toolsLabel": {
+    "message": "Hulpmiddelen"
+  },
+  "toolPhotos": {
+    "message": "Foto's naar PDF"
+  },
+  "toolMerge": {
+    "message": "PDF samenvoegen"
+  },
+  "toolCompress": {
+    "message": "PDF comprimeren"
+  },
+  "photosHint": {
+    "message": "Voeg foto's toe, zet ze in volgorde en bewaar ze als één PDF."
+  },
+  "photosDrop": {
+    "message": "Sleep foto's hierheen of"
+  },
+  "photosChoose": {
+    "message": "Foto's kiezen"
+  },
+  "mergeHint": {
+    "message": "Voeg PDF-bestanden toe, orden de pagina's en bewaar ze als één PDF. Foto's kunnen ook."
+  },
+  "mergeDrop": {
+    "message": "Sleep PDF-bestanden hierheen of"
+  },
+  "mergeChoose": {
+    "message": "PDF-bestanden kiezen"
+  },
+  "orderHint": {
+    "message": "Sleep de pagina's om de volgorde te wijzigen."
+  },
+  "pageSize": {
+    "message": "Paginaformaat"
+  },
+  "sizeA4": {
+    "message": "A4"
+  },
+  "sizeLetter": {
+    "message": "Letter (VS)"
+  },
+  "sizeImage": {
+    "message": "Zoals de foto"
+  },
+  "margin": {
+    "message": "Marge"
+  },
+  "marginNone": {
+    "message": "Geen"
+  },
+  "marginSmall": {
+    "message": "Smal"
+  },
+  "marginLarge": {
+    "message": "Breed"
+  },
+  "makePdf": {
+    "message": "Opslaan als PDF"
+  },
+  "startOver": {
+    "message": "Opnieuw beginnen"
+  },
+  "rotate": {
+    "message": "Draaien"
+  },
+  "moveEarlier": {
+    "message": "Naar voren"
+  },
+  "moveLater": {
+    "message": "Naar achteren"
+  },
+  "remove": {
+    "message": "Verwijderen"
+  },
+  "pageLabel": {
+    "message": "$NAME$, pagina $PAGE$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "report.pdf"
+      },
+      "page": {
+        "content": "$2",
+        "example": "3"
+      }
+    }
+  },
+  "skippedPassword": {
+    "message": "$NAME$ is beveiligd met een wachtwoord en is niet toegevoegd.",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "bank.pdf"
+      }
+    }
+  },
+  "skippedBroken": {
+    "message": "$NAME$ kon niet worden geopend en is niet toegevoegd.",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "photo.heic"
+      }
+    }
+  },
+  "opening": {
+    "message": "$NAME$ openen...",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "report.pdf"
+      }
+    }
+  },
+  "making": {
+    "message": "Je PDF wordt gemaakt..."
+  },
+  "saved": {
+    "message": "$NAME$ ($SIZE$) is opgeslagen in je downloads.",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "photos.pdf"
+      },
+      "size": {
+        "content": "$2",
+        "example": "2.4 MB"
+      }
+    }
+  },
+  "downloadAgain": {
+    "message": "Opnieuw downloaden"
+  },
+  "makeSmaller": {
+    "message": "Kleiner bestand nodig? Comprimeer het"
+  },
+  "failed": {
+    "message": "Er ging iets mis: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "Invalid PDF structure"
+      }
+    }
+  },
+  "compressHint": {
+    "message": "Maak een PDF klein genoeg voor een uploadformulier met een maximale grootte."
+  },
+  "compressDrop": {
+    "message": "Sleep een PDF hierheen of"
+  },
+  "compressChoose": {
+    "message": "Een PDF kiezen"
+  },
+  "fileInfo": {
+    "message": "$NAME$: $SIZE$, pagina's: $PAGES$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "report.pdf"
+      },
+      "size": {
+        "content": "$2",
+        "example": "2.4 MB"
+      },
+      "pages": {
+        "content": "$3",
+        "example": "12"
+      }
+    }
+  },
+  "targetLabel": {
+    "message": "Kleiner maken dan"
+  },
+  "targetOther": {
+    "message": "Anders"
+  },
+  "targetInvalid": {
+    "message": "Vul minstens 10 KB in."
+  },
+  "compress": {
+    "message": "Comprimeren"
+  },
+  "stepLossless": {
+    "message": "Bestand compacter opslaan..."
+  },
+  "stepImages": {
+    "message": "Foto's in de PDF verkleinen..."
+  },
+  "stepPages": {
+    "message": "Pagina's worden afbeeldingen: pagina $PAGE$ van $PAGES$",
+    "placeholders": {
+      "page": {
+        "content": "$1",
+        "example": "3"
+      },
+      "pages": {
+        "content": "$2",
+        "example": "12"
+      }
+    }
+  },
+  "doneFits": {
+    "message": "Klaar: $BEFORE$ is nu $AFTER$.",
+    "placeholders": {
+      "before": {
+        "content": "$1",
+        "example": "2.4 MB"
+      },
+      "after": {
+        "content": "$2",
+        "example": "187 KB"
+      }
+    }
+  },
+  "doneUnchanged": {
+    "message": "Dit bestand is $SIZE$ en zit al onder de limiet. Niets te doen.",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "150 KB"
+      }
+    }
+  },
+  "doneTooBig": {
+    "message": "Het lukte niet onder $TARGET$. De kleinste versie is $SIZE$.",
+    "placeholders": {
+      "target": {
+        "content": "$1",
+        "example": "100 KB"
+      },
+      "size": {
+        "content": "$2",
+        "example": "143 KB"
+      }
+    }
+  },
+  "download": {
+    "message": "Downloaden"
+  },
+  "warnPages": {
+    "message": "Om te passen is elke pagina als afbeelding opgeslagen. Tekst kan niet meer worden geselecteerd, doorzocht of gekopieerd."
+  },
+  "checkPreview": {
+    "message": "Controleer of de eerste pagina nog goed leesbaar is:"
+  },
+  "stop": {
+    "message": "Stoppen"
+  },
+  "stopped": {
+    "message": "Gestopt."
+  },
+  "reviewPrompt": {
+    "message": "Werkt FitPDF goed voor je?"
+  },
+  "reviewLink": {
+    "message": "Schrijf een review"
+  },
+  "dismiss": {
+    "message": "Sluiten"
+  },
+  "supportTitle": {
+    "message": "Steun FitPDF"
+  },
+  "supportText": {
+    "message": "FitPDF is gratis en open source, zonder advertenties en zonder tracking. Bespaart het je tijd, dan kun je de ontwikkeling steunen."
+  },
+  "buyCoffee": {
+    "message": "Trakteer me op koffie"
+  },
+  "supportLink": {
+    "message": "Sponsor op GitHub"
+  },
+  "starGithub": {
+    "message": "Ster op GitHub"
+  },
+  "moreFromDeveloper": {
+    "message": "Meer van de ontwikkelaar"
+  },
+  "version": {
+    "message": "Versie $VERSION$",
+    "placeholders": {
+      "version": {
+        "content": "$1",
+        "example": "1.0.0"
+      }
+    }
+  },
+  "sourceCode": {
+    "message": "Broncode"
+  },
+  "reportProblem": {
+    "message": "Probleem melden"
+  }
+}

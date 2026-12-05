@@ -1,0 +1,306 @@
+{
+  "extName": {
+    "message": "FitPDF: JPG sang PDF, ghép PDF và nén PDF xuống KB (ngoại tuyến)"
+  },
+  "extDescription": {
+    "message": "Tạo PDF từ ảnh, ghép các tệp PDF và nén PDF đúng kích thước như 200 KB. Chạy ngoại tuyến, tệp không bao giờ được tải lên."
+  },
+  "tagline": {
+    "message": "Tệp của bạn ở lại trên máy tính này. Không có gì được tải lên."
+  },
+  "toolsLabel": {
+    "message": "Công cụ"
+  },
+  "toolPhotos": {
+    "message": "Ảnh sang PDF"
+  },
+  "toolMerge": {
+    "message": "Ghép PDF"
+  },
+  "toolCompress": {
+    "message": "Nén PDF"
+  },
+  "photosHint": {
+    "message": "Thêm ảnh, sắp xếp thứ tự, rồi lưu thành một tệp PDF."
+  },
+  "photosDrop": {
+    "message": "Thả ảnh vào đây, hoặc"
+  },
+  "photosChoose": {
+    "message": "Chọn ảnh"
+  },
+  "mergeHint": {
+    "message": "Thêm tệp PDF, sắp xếp các trang, rồi lưu thành một tệp PDF. Bạn cũng có thể thêm ảnh."
+  },
+  "mergeDrop": {
+    "message": "Thả tệp PDF vào đây, hoặc"
+  },
+  "mergeChoose": {
+    "message": "Chọn tệp PDF"
+  },
+  "orderHint": {
+    "message": "Kéo các trang để đổi thứ tự."
+  },
+  "pageSize": {
+    "message": "Khổ giấy"
+  },
+  "sizeA4": {
+    "message": "A4"
+  },
+  "sizeLetter": {
+    "message": "Letter (Mỹ)"
+  },
+  "sizeImage": {
+    "message": "Giống ảnh"
+  },
+  "margin": {
+    "message": "Lề"
+  },
+  "marginNone": {
+    "message": "Không"
+  },
+  "marginSmall": {
+    "message": "Nhỏ"
+  },
+  "marginLarge": {
+    "message": "Lớn"
+  },
+  "makePdf": {
+    "message": "Lưu thành PDF"
+  },
+  "startOver": {
+    "message": "Làm lại từ đầu"
+  },
+  "rotate": {
+    "message": "Xoay"
+  },
+  "moveEarlier": {
+    "message": "Chuyển lên trước"
+  },
+  "moveLater": {
+    "message": "Chuyển ra sau"
+  },
+  "remove": {
+    "message": "Xóa"
+  },
+  "pageLabel": {
+    "message": "$NAME$, trang $PAGE$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "report.pdf"
+      },
+      "page": {
+        "content": "$2",
+        "example": "3"
+      }
+    }
+  },
+  "skippedPassword": {
+    "message": "$NAME$ được bảo vệ bằng mật khẩu nên chưa được thêm.",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "bank.pdf"
+      }
+    }
+  },
+  "skippedBroken": {
+    "message": "Không mở được $NAME$ nên chưa được thêm.",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "photo.heic"
+      }
+    }
+  },
+  "opening": {
+    "message": "Đang mở $NAME$...",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "report.pdf"
+      }
+    }
+  },
+  "making": {
+    "message": "Đang tạo PDF..."
+  },
+  "saved": {
+    "message": "Đã lưu $NAME$ ($SIZE$) vào thư mục tải xuống.",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "photos.pdf"
+      },
+      "size": {
+        "content": "$2",
+        "example": "2.4 MB"
+      }
+    }
+  },
+  "downloadAgain": {
+    "message": "Tải xuống lại"
+  },
+  "makeSmaller": {
+    "message": "Cần tệp nhỏ hơn? Nén ngay"
+  },
+  "failed": {
+    "message": "Đã xảy ra lỗi: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "Invalid PDF structure"
+      }
+    }
+  },
+  "compressHint": {
+    "message": "Làm PDF đủ nhỏ cho biểu mẫu tải lên có giới hạn dung lượng."
+  },
+  "compressDrop": {
+    "message": "Thả tệp PDF vào đây, hoặc"
+  },
+  "compressChoose": {
+    "message": "Chọn tệp PDF"
+  },
+  "fileInfo": {
+    "message": "$NAME$: $SIZE$, số trang: $PAGES$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "report.pdf"
+      },
+      "size": {
+        "content": "$2",
+        "example": "2.4 MB"
+      },
+      "pages": {
+        "content": "$3",
+        "example": "12"
+      }
+    }
+  },
+  "targetLabel": {
+    "message": "Nén nhỏ hơn"
+  },
+  "targetOther": {
+    "message": "Khác"
+  },
+  "targetInvalid": {
+    "message": "Nhập kích thước ít nhất 10 KB."
+  },
+  "compress": {
+    "message": "Nén"
+  },
+  "stepLossless": {
+    "message": "Đang lưu tệp gọn hơn..."
+  },
+  "stepImages": {
+    "message": "Đang thu nhỏ ảnh trong PDF..."
+  },
+  "stepPages": {
+    "message": "Đang chuyển trang thành ảnh: trang $PAGE$ / $PAGES$",
+    "placeholders": {
+      "page": {
+        "content": "$1",
+        "example": "3"
+      },
+      "pages": {
+        "content": "$2",
+        "example": "12"
+      }
+    }
+  },
+  "doneFits": {
+    "message": "Xong: $BEFORE$ giờ chỉ còn $AFTER$.",
+    "placeholders": {
+      "before": {
+        "content": "$1",
+        "example": "2.4 MB"
+      },
+      "after": {
+        "content": "$2",
+        "example": "187 KB"
+      }
+    }
+  },
+  "doneUnchanged": {
+    "message": "Tệp này có $SIZE$, đã dưới giới hạn. Không cần làm gì.",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "150 KB"
+      }
+    }
+  },
+  "doneTooBig": {
+    "message": "Không thể nén xuống dưới $TARGET$. Bản nhỏ nhất là $SIZE$.",
+    "placeholders": {
+      "target": {
+        "content": "$1",
+        "example": "100 KB"
+      },
+      "size": {
+        "content": "$2",
+        "example": "143 KB"
+      }
+    }
+  },
+  "download": {
+    "message": "Tải xuống"
+  },
+  "warnPages": {
+    "message": "Để vừa kích thước, mỗi trang đã được lưu thành ảnh. Không thể chọn, tìm hoặc sao chép văn bản nữa."
+  },
+  "checkPreview": {
+    "message": "Kiểm tra xem trang đầu tiên vẫn dễ đọc:"
+  },
+  "stop": {
+    "message": "Dừng"
+  },
+  "stopped": {
+    "message": "Đã dừng."
+  },
+  "reviewPrompt": {
+    "message": "FitPDF có hữu ích với bạn không?"
+  },
+  "reviewLink": {
+    "message": "Viết đánh giá"
+  },
+  "dismiss": {
+    "message": "Đóng"
+  },
+  "supportTitle": {
+    "message": "Ủng hộ FitPDF"
+  },
+  "supportText": {
+    "message": "FitPDF miễn phí và mã nguồn mở, không quảng cáo, không theo dõi. Nếu nó giúp bạn tiết kiệm thời gian, bạn có thể ủng hộ việc phát triển."
+  },
+  "buyCoffee": {
+    "message": "Mời tôi một ly cà phê"
+  },
+  "supportLink": {
+    "message": "Tài trợ trên GitHub"
+  },
+  "starGithub": {
+    "message": "Gắn sao trên GitHub"
+  },
+  "moreFromDeveloper": {
+    "message": "Thêm từ nhà phát triển"
+  },
+  "version": {
+    "message": "Phiên bản $VERSION$",
+    "placeholders": {
+      "version": {
+        "content": "$1",
+        "example": "1.0.0"
+      }
+    }
+  },
+  "sourceCode": {
+    "message": "Mã nguồn"
+  },
+  "reportProblem": {
+    "message": "Báo cáo sự cố"
+  }
+}
