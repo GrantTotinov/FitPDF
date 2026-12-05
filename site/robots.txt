@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://granttotinov.github.io/FitPDF/sitemap.xml

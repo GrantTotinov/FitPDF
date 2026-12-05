@@ -8,7 +8,17 @@ Get your files ready to upload: make a PDF from photos, merge PDFs, and compress
 - **No upload, no limits:** everything runs in your browser. No account, no daily limit, no watermark.
 - **No access to websites:** FitPDF cannot read the sites you visit. It only sees the files you give it, and its one permission stores your last choices.
 
-Built for Chrome, Edge and Firefox (Manifest V3).
+Built for Chrome, Edge and Firefox (Manifest V3). Available in 19 languages. Website and guides: https://granttotinov.github.io/FitPDF/
+
+## Install
+
+Chrome Web Store, Microsoft Edge Add-ons and Firefox Add-ons: coming soon.
+
+Until then, download the zip for your browser from [Releases](https://github.com/GrantTotinov/FitPDF/releases), unzip it, open `chrome://extensions` (or `edge://extensions`), turn on Developer mode and choose "Load unpacked".
+
+## Privacy
+
+Your files are opened, combined and compressed inside your browser and never uploaded. No analytics, no tracking, no remote code. Details: [PRIVACY.md](PRIVACY.md).
 
 ## Known limits
 
@@ -27,7 +37,12 @@ pnpm dev          # Chrome with live reload
 pnpm test         # unit tests
 pnpm e2e          # real extension in Playwright Chromium, test files made on the spot
 pnpm build        # Chrome, Edge and Firefox builds in .output/
+pnpm e2e:edge     # the same checks in the installed Microsoft Edge
+pnpm e2e:firefox  # Firefox checks over WebDriver BiDi (needs Firefox)
+pnpm store:assets # toolbar icons and store images from store/icon.svg and real runs
 ```
+
+Releasing: [docs/RELEASING.md](docs/RELEASING.md). Manual checks: [docs/QA.md](docs/QA.md).
 
 ## Credits
 
