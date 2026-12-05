@@ -1,0 +1,306 @@
+{
+  "extName": {
+    "message": "FitPDF: JPG ke PDF, Gabung PDF & Kompres PDF ke KB (Offline)"
+  },
+  "extDescription": {
+    "message": "Buat PDF dari foto, gabungkan PDF, dan kompres PDF ke ukuran pasti seperti 200 KB. Berjalan offline, file tidak pernah diunggah."
+  },
+  "tagline": {
+    "message": "File Anda tetap di komputer ini. Tidak ada yang diunggah."
+  },
+  "toolsLabel": {
+    "message": "Alat"
+  },
+  "toolPhotos": {
+    "message": "Foto ke PDF"
+  },
+  "toolMerge": {
+    "message": "Gabung PDF"
+  },
+  "toolCompress": {
+    "message": "Kompres PDF"
+  },
+  "photosHint": {
+    "message": "Tambahkan foto, urutkan, lalu simpan sebagai satu PDF."
+  },
+  "photosDrop": {
+    "message": "Letakkan foto di sini, atau"
+  },
+  "photosChoose": {
+    "message": "Pilih foto"
+  },
+  "mergeHint": {
+    "message": "Tambahkan file PDF, atur halamannya, lalu simpan sebagai satu PDF. Anda juga bisa menambahkan foto."
+  },
+  "mergeDrop": {
+    "message": "Letakkan file PDF di sini, atau"
+  },
+  "mergeChoose": {
+    "message": "Pilih file PDF"
+  },
+  "orderHint": {
+    "message": "Seret halaman untuk mengubah urutan."
+  },
+  "pageSize": {
+    "message": "Ukuran halaman"
+  },
+  "sizeA4": {
+    "message": "A4"
+  },
+  "sizeLetter": {
+    "message": "Letter (AS)"
+  },
+  "sizeImage": {
+    "message": "Sama dengan foto"
+  },
+  "margin": {
+    "message": "Margin"
+  },
+  "marginNone": {
+    "message": "Tanpa"
+  },
+  "marginSmall": {
+    "message": "Kecil"
+  },
+  "marginLarge": {
+    "message": "Besar"
+  },
+  "makePdf": {
+    "message": "Simpan sebagai PDF"
+  },
+  "startOver": {
+    "message": "Mulai lagi"
+  },
+  "rotate": {
+    "message": "Putar"
+  },
+  "moveEarlier": {
+    "message": "Pindah ke depan"
+  },
+  "moveLater": {
+    "message": "Pindah ke belakang"
+  },
+  "remove": {
+    "message": "Hapus"
+  },
+  "pageLabel": {
+    "message": "$NAME$, halaman $PAGE$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "report.pdf"
+      },
+      "page": {
+        "content": "$2",
+        "example": "3"
+      }
+    }
+  },
+  "skippedPassword": {
+    "message": "$NAME$ dilindungi kata sandi, jadi tidak ditambahkan.",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "bank.pdf"
+      }
+    }
+  },
+  "skippedBroken": {
+    "message": "$NAME$ tidak bisa dibuka, jadi tidak ditambahkan.",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "photo.heic"
+      }
+    }
+  },
+  "opening": {
+    "message": "Membuka $NAME$...",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "report.pdf"
+      }
+    }
+  },
+  "making": {
+    "message": "Membuat PDF Anda..."
+  },
+  "saved": {
+    "message": "$NAME$ ($SIZE$) disimpan ke unduhan Anda.",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "photos.pdf"
+      },
+      "size": {
+        "content": "$2",
+        "example": "2.4 MB"
+      }
+    }
+  },
+  "downloadAgain": {
+    "message": "Unduh lagi"
+  },
+  "makeSmaller": {
+    "message": "Perlu file yang lebih kecil? Kompres"
+  },
+  "failed": {
+    "message": "Terjadi masalah: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "Invalid PDF structure"
+      }
+    }
+  },
+  "compressHint": {
+    "message": "Buat PDF cukup kecil untuk formulir unggahan yang punya batas ukuran."
+  },
+  "compressDrop": {
+    "message": "Letakkan PDF di sini, atau"
+  },
+  "compressChoose": {
+    "message": "Pilih PDF"
+  },
+  "fileInfo": {
+    "message": "$NAME$: $SIZE$, halaman: $PAGES$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "report.pdf"
+      },
+      "size": {
+        "content": "$2",
+        "example": "2.4 MB"
+      },
+      "pages": {
+        "content": "$3",
+        "example": "12"
+      }
+    }
+  },
+  "targetLabel": {
+    "message": "Buat lebih kecil dari"
+  },
+  "targetOther": {
+    "message": "Lainnya"
+  },
+  "targetInvalid": {
+    "message": "Masukkan ukuran minimal 10 KB."
+  },
+  "compress": {
+    "message": "Kompres"
+  },
+  "stepLossless": {
+    "message": "Menyimpan file dengan lebih ringkas..."
+  },
+  "stepImages": {
+    "message": "Mengecilkan foto di dalam PDF..."
+  },
+  "stepPages": {
+    "message": "Mengubah halaman menjadi gambar: halaman $PAGE$ dari $PAGES$",
+    "placeholders": {
+      "page": {
+        "content": "$1",
+        "example": "3"
+      },
+      "pages": {
+        "content": "$2",
+        "example": "12"
+      }
+    }
+  },
+  "doneFits": {
+    "message": "Selesai: $BEFORE$ sekarang menjadi $AFTER$.",
+    "placeholders": {
+      "before": {
+        "content": "$1",
+        "example": "2.4 MB"
+      },
+      "after": {
+        "content": "$2",
+        "example": "187 KB"
+      }
+    }
+  },
+  "doneUnchanged": {
+    "message": "File ini $SIZE$, sudah di bawah batas. Tidak ada yang perlu dilakukan.",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "150 KB"
+      }
+    }
+  },
+  "doneTooBig": {
+    "message": "Tidak bisa di bawah $TARGET$. Versi terkecil adalah $SIZE$.",
+    "placeholders": {
+      "target": {
+        "content": "$1",
+        "example": "100 KB"
+      },
+      "size": {
+        "content": "$2",
+        "example": "143 KB"
+      }
+    }
+  },
+  "download": {
+    "message": "Unduh"
+  },
+  "warnPages": {
+    "message": "Agar muat, setiap halaman disimpan sebagai gambar. Teks tidak bisa lagi dipilih, dicari, atau disalin."
+  },
+  "checkPreview": {
+    "message": "Pastikan halaman pertama masih mudah dibaca:"
+  },
+  "stop": {
+    "message": "Hentikan"
+  },
+  "stopped": {
+    "message": "Dihentikan."
+  },
+  "reviewPrompt": {
+    "message": "Apakah FitPDF berguna untuk Anda?"
+  },
+  "reviewLink": {
+    "message": "Beri ulasan"
+  },
+  "dismiss": {
+    "message": "Tutup"
+  },
+  "supportTitle": {
+    "message": "Dukung FitPDF"
+  },
+  "supportText": {
+    "message": "FitPDF gratis dan open source, tanpa iklan dan tanpa pelacakan. Jika menghemat waktu Anda, Anda bisa mendukung pengembangannya."
+  },
+  "buyCoffee": {
+    "message": "Traktir saya kopi"
+  },
+  "supportLink": {
+    "message": "Sponsori di GitHub"
+  },
+  "starGithub": {
+    "message": "Beri bintang di GitHub"
+  },
+  "moreFromDeveloper": {
+    "message": "Lainnya dari developer"
+  },
+  "version": {
+    "message": "Versi $VERSION$",
+    "placeholders": {
+      "version": {
+        "content": "$1",
+        "example": "1.0.0"
+      }
+    }
+  },
+  "sourceCode": {
+    "message": "Kode sumber"
+  },
+  "reportProblem": {
+    "message": "Laporkan masalah"
+  }
+}

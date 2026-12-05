@@ -23,7 +23,10 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "e2e": "wxt build && node scripts/e2e.ts",
-    "postinstall": "wxt prepare"
+    "e2e:edge": "wxt build -b edge && node scripts/e2e.ts --edge",
+    "e2e:firefox": "wxt build -b firefox --mv3 && node scripts/e2e-firefox.ts",
+    "postinstall": "wxt prepare",
+    "store:assets": "wxt build && node scripts/store-assets.ts"
   },
   "dependencies": {
     "@cantoo/pdf-lib": "2.11.1",

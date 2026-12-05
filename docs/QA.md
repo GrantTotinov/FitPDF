@@ -1,11 +1,11 @@
 # Manual QA
 
-Things `pnpm e2e` cannot check. Run them on a real install (`pnpm build`, then load `.output/<browser>-mv3` unpacked) before a release.
+Things `pnpm e2e`, `pnpm e2e:edge` and `pnpm e2e:firefox` cannot check. Run them on a real install (`pnpm build`, then load `.output/<browser>-mv3` unpacked) before a release.
 
 ## General
 
 - [ ] Install: the FitPDF tab opens once. The toolbar button opens it again.
-- [ ] The store page and `chrome://extensions` show no permissions.
+- [ ] Installing shows no permission warning (`storage` has none) and the details page lists no site access.
 - [ ] Dark mode and light mode look right (all three tools, results, errors).
 - [ ] Keyboard only: Tab reaches "Choose photos", every page button, the options and "Save as PDF". Focus stays on a page button after moving the page.
 - [ ] A screen reader announces "Making your PDF..." and the result line.
@@ -30,10 +30,15 @@ Things `pnpm e2e` cannot check. Run them on a real install (`pnpm build`, then l
 
 - [ ] A scanned PDF from a real scanner (often JPEG 2000 or JBIG2): compresses, page 1 preview looks right.
 - [ ] A text-only PDF (an exported Word document): 1 MB target keeps text selectable.
-- [ ] A 50-page scan to 500 KB: progress shows page numbers, the result arrives.
+- [ ] A 50-page scan to 500 KB: progress shows page numbers, the result arrives, also after switching to another tab and back.
 - [ ] The downloaded file's size in the file manager is under the target (Windows shows KB as 1024 bytes, so it shows a slightly smaller number).
 - [ ] Upload the result to a real form with a size limit.
 
 ## Firefox
 
-- [ ] Same checks as above, especially the PDF.js worker, scanned PDFs (wasm decoders) and downloads.
+`pnpm e2e:firefox` covers photos, merge (thumbnails, locked and broken files), both compress steps (also from a background tab) and remembered choices. By hand:
+
+- [ ] The toolbar button opens the tab; installing opens it once.
+- [ ] Drag to reorder pages, and drag and drop from the file manager.
+- [ ] Saving a PDF: Firefox may open the downloaded PDF in a new tab (its own setting); the file is in Downloads either way.
+- [ ] A scanned PDF with JPEG 2000 or JBIG2 images (wasm decoders).

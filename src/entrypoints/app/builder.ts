@@ -1,11 +1,12 @@
 import { PDFDocument } from '@cantoo/pdf-lib';
 import { buildPdf, type Part } from '../../lib/build';
 import { download } from '../../lib/download';
-import { localize, t, type MessageKey } from '../../lib/i18n';
+import { fileSize, localize, t, type MessageKey } from '../../lib/i18n';
 import { prepareImage } from '../../lib/images';
 import type { Margin, PageSize } from '../../lib/layout';
 import { closePdf, isPasswordError, openPdf, thumbnail } from '../../lib/pdfjs';
-import { baseName, formatSize, isPdf } from '../../lib/size';
+import type { Settings } from '../../lib/settings';
+import { baseName, isPdf } from '../../lib/size';
 
 export interface BuilderOptions {
   text: Record<'hint' | 'drop' | 'choose', MessageKey>;
@@ -15,6 +16,11 @@ export interface BuilderOptions {
   suffix: string;
   /** Opens the result in the compress tool. */
   compress: (file: File) => void;
+  /** Page size and margin to start with, and where changes go. */
+  settings: Settings;
+  remember: (patch: Partial<Settings>) => void;
+  /** Called after each PDF saved. */
+  saved: () => void;
 }
 
 /** A page of the result: a page of a PDF or a photo, with its card in the list. */
@@ -38,7 +44,10 @@ export function createBuilder(root: HTMLElement, options: BuilderOptions) {
   }
   // Both tools are on one page: their radio groups need their own names.
   for (const radio of root.querySelectorAll<HTMLInputElement>('input[type=radio]')) {
-    radio.name = `${root.id}-${radio.name}`;
+    const setting = radio.name as 'pageSize' | 'margin';
+    radio.checked = radio.value === options.settings[setting];
+    radio.name = `${root.id}-${setting}`;
+    radio.addEventListener('change', () => options.remember({ [setting]: radio.value }));
   }
   const input = $<HTMLInputElement>('input[type=file]');
   input.accept = options.accept;
@@ -223,12 +232,17 @@ export function createBuilder(root: HTMLElement, options: BuilderOptions) {
     render();
     status.textContent = t('making');
     try {
-      const bytes = await buildPdf(items, checked('size') as PageSize, checked('margin') as Margin);
+      const bytes = await buildPdf(
+        items,
+        checked('pageSize') as PageSize,
+        checked('margin') as Margin,
+      );
       const name = `${baseName(items[0]!.file)}${options.suffix}.pdf`;
       result = { bytes, name };
       download(bytes, name);
-      status.textContent = t('saved', [name, formatSize(bytes.length)]);
+      status.textContent = t('saved', [name, fileSize(bytes.length)]);
       done.hidden = false;
+      options.saved();
     } catch (err) {
       console.error('FitPDF:', err);
       status.textContent = t('failed', String((err as Error).message ?? err));

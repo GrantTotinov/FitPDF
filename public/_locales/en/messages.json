@@ -89,21 +89,42 @@
   "pageLabel": {
     "message": "$NAME$, page $PAGE$",
     "placeholders": {
-      "name": { "content": "$1", "example": "report.pdf" },
-      "page": { "content": "$2", "example": "3" }
+      "name": {
+        "content": "$1",
+        "example": "report.pdf"
+      },
+      "page": {
+        "content": "$2",
+        "example": "3"
+      }
     }
   },
   "skippedPassword": {
     "message": "$NAME$ is protected with a password, so it was not added.",
-    "placeholders": { "name": { "content": "$1", "example": "bank.pdf" } }
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "bank.pdf"
+      }
+    }
   },
   "skippedBroken": {
     "message": "$NAME$ could not be opened, so it was not added.",
-    "placeholders": { "name": { "content": "$1", "example": "photo.heic" } }
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "photo.heic"
+      }
+    }
   },
   "opening": {
     "message": "Opening $NAME$...",
-    "placeholders": { "name": { "content": "$1", "example": "report.pdf" } }
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "report.pdf"
+      }
+    }
   },
   "making": {
     "message": "Making your PDF..."
@@ -111,8 +132,14 @@
   "saved": {
     "message": "Saved $NAME$ ($SIZE$) to your downloads.",
     "placeholders": {
-      "name": { "content": "$1", "example": "photos.pdf" },
-      "size": { "content": "$2", "example": "2.4 MB" }
+      "name": {
+        "content": "$1",
+        "example": "photos.pdf"
+      },
+      "size": {
+        "content": "$2",
+        "example": "2.4 MB"
+      }
     }
   },
   "downloadAgain": {
@@ -123,7 +150,12 @@
   },
   "failed": {
     "message": "Something went wrong: $ERROR$",
-    "placeholders": { "error": { "content": "$1", "example": "Invalid PDF structure" } }
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "Invalid PDF structure"
+      }
+    }
   },
   "compressHint": {
     "message": "Make a PDF small enough for an upload form with a size limit."
@@ -135,11 +167,20 @@
     "message": "Choose a PDF"
   },
   "fileInfo": {
-    "message": "$NAME$: $SIZE$, $PAGES$ pages",
+    "message": "$NAME$: $SIZE$, pages: $PAGES$",
     "placeholders": {
-      "name": { "content": "$1", "example": "report.pdf" },
-      "size": { "content": "$2", "example": "2.4 MB" },
-      "pages": { "content": "$3", "example": "12" }
+      "name": {
+        "content": "$1",
+        "example": "report.pdf"
+      },
+      "size": {
+        "content": "$2",
+        "example": "2.4 MB"
+      },
+      "pages": {
+        "content": "$3",
+        "example": "12"
+      }
     }
   },
   "targetLabel": {
@@ -163,26 +204,49 @@
   "stepPages": {
     "message": "Turning pages into pictures: page $PAGE$ of $PAGES$",
     "placeholders": {
-      "page": { "content": "$1", "example": "3" },
-      "pages": { "content": "$2", "example": "12" }
+      "page": {
+        "content": "$1",
+        "example": "3"
+      },
+      "pages": {
+        "content": "$2",
+        "example": "12"
+      }
     }
   },
   "doneFits": {
     "message": "Done: $BEFORE$ is now $AFTER$.",
     "placeholders": {
-      "before": { "content": "$1", "example": "2.4 MB" },
-      "after": { "content": "$2", "example": "187 KB" }
+      "before": {
+        "content": "$1",
+        "example": "2.4 MB"
+      },
+      "after": {
+        "content": "$2",
+        "example": "187 KB"
+      }
     }
   },
   "doneUnchanged": {
     "message": "This file is $SIZE$, already under the limit. Nothing to do.",
-    "placeholders": { "size": { "content": "$1", "example": "150 KB" } }
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "150 KB"
+      }
+    }
   },
   "doneTooBig": {
     "message": "Could not get it under $TARGET$. The smallest version is $SIZE$.",
     "placeholders": {
-      "target": { "content": "$1", "example": "100 KB" },
-      "size": { "content": "$2", "example": "143 KB" }
+      "target": {
+        "content": "$1",
+        "example": "100 KB"
+      },
+      "size": {
+        "content": "$2",
+        "example": "143 KB"
+      }
     }
   },
   "download": {
@@ -193,5 +257,53 @@
   },
   "checkPreview": {
     "message": "Check that the first page is still easy to read:"
+  },
+  "stop": {
+    "message": "Stop"
+  },
+  "stopped": {
+    "message": "Stopped."
+  },
+  "reviewPrompt": {
+    "message": "Is FitPDF working for you?"
+  },
+  "reviewLink": {
+    "message": "Leave a review"
+  },
+  "dismiss": {
+    "message": "Dismiss"
+  },
+  "supportTitle": {
+    "message": "Support FitPDF"
+  },
+  "supportText": {
+    "message": "FitPDF is free and open source, with no ads, no limits and no tracking. If it saves you time, you can support its development."
+  },
+  "buyCoffee": {
+    "message": "Buy me a coffee"
+  },
+  "supportLink": {
+    "message": "Sponsor on GitHub"
+  },
+  "starGithub": {
+    "message": "Star on GitHub"
+  },
+  "moreFromDeveloper": {
+    "message": "More from the developer"
+  },
+  "version": {
+    "message": "Version $VERSION$",
+    "placeholders": {
+      "version": {
+        "content": "$1",
+        "example": "1.0.0"
+      }
+    }
+  },
+  "sourceCode": {
+    "message": "Source code"
+  },
+  "reportProblem": {
+    "message": "Report a problem"
   }
 }

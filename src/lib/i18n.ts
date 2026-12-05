@@ -1,3 +1,5 @@
+import { formatSize } from './size';
+
 export type MessageKey = Parameters<typeof browser.i18n.getMessage>[0];
 
 export const t = (key: MessageKey, subs?: string | string[]) => browser.i18n.getMessage(key, subs);
@@ -11,3 +13,6 @@ export function localize(root: ParentNode = document): void {
     el.placeholder = t(el.dataset.placeholder as MessageKey);
   }
 }
+
+/** "187 KB", "2.4 MB" with the decimal separator of the UI language. */
+export const fileSize = (bytes: number) => formatSize(bytes, browser.i18n.getUILanguage());

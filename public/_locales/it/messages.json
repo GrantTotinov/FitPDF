@@ -1,0 +1,306 @@
+{
+  "extName": {
+    "message": "FitPDF: da JPG a PDF, unire PDF e comprimere PDF in KB (offline)"
+  },
+  "extDescription": {
+    "message": "Crea PDF dalle foto, unisci PDF e comprimi un PDF a una dimensione esatta, come 200 KB. Funziona offline, nessun caricamento."
+  },
+  "tagline": {
+    "message": "I tuoi file restano su questo computer. Non viene caricato nulla."
+  },
+  "toolsLabel": {
+    "message": "Strumenti"
+  },
+  "toolPhotos": {
+    "message": "Foto in PDF"
+  },
+  "toolMerge": {
+    "message": "Unisci PDF"
+  },
+  "toolCompress": {
+    "message": "Comprimi PDF"
+  },
+  "photosHint": {
+    "message": "Aggiungi le foto, mettile in ordine e salvale come un unico PDF."
+  },
+  "photosDrop": {
+    "message": "Trascina qui le foto oppure"
+  },
+  "photosChoose": {
+    "message": "Scegli le foto"
+  },
+  "mergeHint": {
+    "message": "Aggiungi file PDF, ordina le pagine e salvale come un unico PDF. Puoi aggiungere anche foto."
+  },
+  "mergeDrop": {
+    "message": "Trascina qui i file PDF oppure"
+  },
+  "mergeChoose": {
+    "message": "Scegli i file PDF"
+  },
+  "orderHint": {
+    "message": "Trascina le pagine per cambiare l'ordine."
+  },
+  "pageSize": {
+    "message": "Formato pagina"
+  },
+  "sizeA4": {
+    "message": "A4"
+  },
+  "sizeLetter": {
+    "message": "Lettera US"
+  },
+  "sizeImage": {
+    "message": "Come la foto"
+  },
+  "margin": {
+    "message": "Margine"
+  },
+  "marginNone": {
+    "message": "Nessuno"
+  },
+  "marginSmall": {
+    "message": "Piccolo"
+  },
+  "marginLarge": {
+    "message": "Grande"
+  },
+  "makePdf": {
+    "message": "Salva come PDF"
+  },
+  "startOver": {
+    "message": "Ricomincia"
+  },
+  "rotate": {
+    "message": "Ruota"
+  },
+  "moveEarlier": {
+    "message": "Sposta prima"
+  },
+  "moveLater": {
+    "message": "Sposta dopo"
+  },
+  "remove": {
+    "message": "Rimuovi"
+  },
+  "pageLabel": {
+    "message": "$NAME$, pagina $PAGE$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "report.pdf"
+      },
+      "page": {
+        "content": "$2",
+        "example": "3"
+      }
+    }
+  },
+  "skippedPassword": {
+    "message": "$NAME$ è protetto da password e non è stato aggiunto.",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "bank.pdf"
+      }
+    }
+  },
+  "skippedBroken": {
+    "message": "Impossibile aprire $NAME$, non è stato aggiunto.",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "photo.heic"
+      }
+    }
+  },
+  "opening": {
+    "message": "Apertura di $NAME$...",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "report.pdf"
+      }
+    }
+  },
+  "making": {
+    "message": "Creazione del PDF..."
+  },
+  "saved": {
+    "message": "$NAME$ ($SIZE$) è stato salvato nei download.",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "photos.pdf"
+      },
+      "size": {
+        "content": "$2",
+        "example": "2.4 MB"
+      }
+    }
+  },
+  "downloadAgain": {
+    "message": "Scarica di nuovo"
+  },
+  "makeSmaller": {
+    "message": "Ti serve un file più piccolo? Comprimilo"
+  },
+  "failed": {
+    "message": "Qualcosa è andato storto: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "Invalid PDF structure"
+      }
+    }
+  },
+  "compressHint": {
+    "message": "Rendi un PDF abbastanza piccolo per un modulo di caricamento con un limite di dimensione."
+  },
+  "compressDrop": {
+    "message": "Trascina qui un PDF oppure"
+  },
+  "compressChoose": {
+    "message": "Scegli un PDF"
+  },
+  "fileInfo": {
+    "message": "$NAME$: $SIZE$, pagine: $PAGES$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "report.pdf"
+      },
+      "size": {
+        "content": "$2",
+        "example": "2.4 MB"
+      },
+      "pages": {
+        "content": "$3",
+        "example": "12"
+      }
+    }
+  },
+  "targetLabel": {
+    "message": "Rendilo più piccolo di"
+  },
+  "targetOther": {
+    "message": "Altro"
+  },
+  "targetInvalid": {
+    "message": "Inserisci una dimensione di almeno 10 KB."
+  },
+  "compress": {
+    "message": "Comprimi"
+  },
+  "stepLossless": {
+    "message": "Salvataggio più compatto del file..."
+  },
+  "stepImages": {
+    "message": "Riduzione delle foto nel PDF..."
+  },
+  "stepPages": {
+    "message": "Pagine trasformate in immagini: pagina $PAGE$ di $PAGES$",
+    "placeholders": {
+      "page": {
+        "content": "$1",
+        "example": "3"
+      },
+      "pages": {
+        "content": "$2",
+        "example": "12"
+      }
+    }
+  },
+  "doneFits": {
+    "message": "Fatto: $BEFORE$ ora sono $AFTER$.",
+    "placeholders": {
+      "before": {
+        "content": "$1",
+        "example": "2.4 MB"
+      },
+      "after": {
+        "content": "$2",
+        "example": "187 KB"
+      }
+    }
+  },
+  "doneUnchanged": {
+    "message": "Questo file pesa $SIZE$, è già sotto il limite. Non c'è niente da fare.",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "150 KB"
+      }
+    }
+  },
+  "doneTooBig": {
+    "message": "Non è stato possibile scendere sotto $TARGET$. La versione più piccola pesa $SIZE$.",
+    "placeholders": {
+      "target": {
+        "content": "$1",
+        "example": "100 KB"
+      },
+      "size": {
+        "content": "$2",
+        "example": "143 KB"
+      }
+    }
+  },
+  "download": {
+    "message": "Scarica"
+  },
+  "warnPages": {
+    "message": "Per rientrare nel limite, ogni pagina è stata salvata come immagine. Il testo non si può più selezionare, cercare o copiare."
+  },
+  "checkPreview": {
+    "message": "Controlla che la prima pagina sia ancora facile da leggere:"
+  },
+  "stop": {
+    "message": "Interrompi"
+  },
+  "stopped": {
+    "message": "Interrotto."
+  },
+  "reviewPrompt": {
+    "message": "FitPDF funziona per te?"
+  },
+  "reviewLink": {
+    "message": "Lascia una recensione"
+  },
+  "dismiss": {
+    "message": "Chiudi"
+  },
+  "supportTitle": {
+    "message": "Sostieni FitPDF"
+  },
+  "supportText": {
+    "message": "FitPDF è gratuito e open source, senza pubblicità e senza tracciamento. Se ti fa risparmiare tempo, puoi sostenerne lo sviluppo."
+  },
+  "buyCoffee": {
+    "message": "Offrimi un caffè"
+  },
+  "supportLink": {
+    "message": "Sponsorizza su GitHub"
+  },
+  "starGithub": {
+    "message": "Stella su GitHub"
+  },
+  "moreFromDeveloper": {
+    "message": "Altro dallo sviluppatore"
+  },
+  "version": {
+    "message": "Versione $VERSION$",
+    "placeholders": {
+      "version": {
+        "content": "$1",
+        "example": "1.0.0"
+      }
+    }
+  },
+  "sourceCode": {
+    "message": "Codice sorgente"
+  },
+  "reportProblem": {
+    "message": "Segnala un problema"
+  }
+}
