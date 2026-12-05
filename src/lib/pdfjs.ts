@@ -34,7 +34,9 @@ export async function renderPage(
   const canvas = document.createElement('canvas');
   canvas.width = Math.max(1, Math.round(viewport.width));
   canvas.height = Math.max(1, Math.round(viewport.height));
-  await page.render({ canvas, viewport }).promise;
+  // 'print': the page as it prints, which is what a copy as pictures should be. Display
+  // rendering waits for animation frames, which stop while the tab is in the background.
+  await page.render({ canvas, viewport, intent: 'print' }).promise;
   page.cleanup();
   return { canvas, width, height };
 }

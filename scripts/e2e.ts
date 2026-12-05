@@ -183,7 +183,7 @@ try {
 
   await check('compress: Stop ends a long run', async () => {
     await page.goto(`${appUrl}#compress`);
-    const original = await pngPdf(await image(1240, 1754, 'image/png'), 6);
+    const original = await pngPdf(await image(1240, 1754, 'image/png'), 30);
     await page.setInputFiles('#compress input[type=file]', [pdfFile('long.pdf', original)]);
     await page.locator('#compress .file-info').waitFor();
     await page.locator('#compress .chip', { hasText: '50 KB' }).locator('input').check();

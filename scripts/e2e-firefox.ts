@@ -241,7 +241,9 @@ try {
     try {
       await until(`() => !document.querySelector('#compress .result').hidden`);
     } catch (err) {
-      throw new Error(`${(err as Error).message}; status: ${await text('#compress .status')}`);
+      throw new Error(`${(err as Error).message}; status: ${await text('#compress .status')}`, {
+        cause: err,
+      });
     }
   };
 
