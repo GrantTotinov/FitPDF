@@ -1,0 +1,197 @@
+{
+  "extName": {
+    "message": "FitPDF: JPG to PDF, Merge PDF & Compress PDF to KB (Offline)",
+    "description": "Store and toolbar name. Max 75 characters. Keep \"FitPDF\"."
+  },
+  "extDescription": {
+    "message": "Make PDFs from photos, merge PDFs and compress a PDF to an exact size like 200 KB. Works offline, files are never uploaded.",
+    "description": "Max 132 characters."
+  },
+  "tagline": {
+    "message": "Your files stay on this computer. Nothing is uploaded."
+  },
+  "toolsLabel": {
+    "message": "Tools",
+    "description": "Screen reader name of the tab bar."
+  },
+  "toolPhotos": {
+    "message": "Photos to PDF"
+  },
+  "toolMerge": {
+    "message": "Merge PDF"
+  },
+  "toolCompress": {
+    "message": "Compress PDF"
+  },
+  "photosHint": {
+    "message": "Add photos, put them in order, then save them as one PDF."
+  },
+  "photosDrop": {
+    "message": "Drop photos here, or"
+  },
+  "photosChoose": {
+    "message": "Choose photos"
+  },
+  "mergeHint": {
+    "message": "Add PDF files, arrange the pages, then save them as one PDF. You can add photos too."
+  },
+  "mergeDrop": {
+    "message": "Drop PDF files here, or"
+  },
+  "mergeChoose": {
+    "message": "Choose PDF files"
+  },
+  "orderHint": {
+    "message": "Drag the pages to change the order."
+  },
+  "pageSize": {
+    "message": "Page size"
+  },
+  "sizeA4": {
+    "message": "A4"
+  },
+  "sizeLetter": {
+    "message": "Letter"
+  },
+  "sizeImage": {
+    "message": "Same as photo"
+  },
+  "margin": {
+    "message": "Margin"
+  },
+  "marginNone": {
+    "message": "None"
+  },
+  "marginSmall": {
+    "message": "Small"
+  },
+  "marginLarge": {
+    "message": "Large"
+  },
+  "makePdf": {
+    "message": "Save as PDF"
+  },
+  "startOver": {
+    "message": "Start over"
+  },
+  "rotate": {
+    "message": "Rotate"
+  },
+  "moveEarlier": {
+    "message": "Move earlier"
+  },
+  "moveLater": {
+    "message": "Move later"
+  },
+  "remove": {
+    "message": "Remove"
+  },
+  "pageLabel": {
+    "message": "$NAME$, page $PAGE$",
+    "placeholders": {
+      "name": { "content": "$1", "example": "report.pdf" },
+      "page": { "content": "$2", "example": "3" }
+    }
+  },
+  "skippedPassword": {
+    "message": "$NAME$ is protected with a password, so it was not added.",
+    "placeholders": { "name": { "content": "$1", "example": "bank.pdf" } }
+  },
+  "skippedBroken": {
+    "message": "$NAME$ could not be opened, so it was not added.",
+    "placeholders": { "name": { "content": "$1", "example": "photo.heic" } }
+  },
+  "opening": {
+    "message": "Opening $NAME$...",
+    "placeholders": { "name": { "content": "$1", "example": "report.pdf" } }
+  },
+  "making": {
+    "message": "Making your PDF..."
+  },
+  "saved": {
+    "message": "Saved $NAME$ ($SIZE$) to your downloads.",
+    "placeholders": {
+      "name": { "content": "$1", "example": "photos.pdf" },
+      "size": { "content": "$2", "example": "2.4 MB" }
+    }
+  },
+  "downloadAgain": {
+    "message": "Download again"
+  },
+  "makeSmaller": {
+    "message": "Need a smaller file? Compress it"
+  },
+  "failed": {
+    "message": "Something went wrong: $ERROR$",
+    "placeholders": { "error": { "content": "$1", "example": "Invalid PDF structure" } }
+  },
+  "compressHint": {
+    "message": "Make a PDF small enough for an upload form with a size limit."
+  },
+  "compressDrop": {
+    "message": "Drop a PDF here, or"
+  },
+  "compressChoose": {
+    "message": "Choose a PDF"
+  },
+  "fileInfo": {
+    "message": "$NAME$: $SIZE$, $PAGES$ pages",
+    "placeholders": {
+      "name": { "content": "$1", "example": "report.pdf" },
+      "size": { "content": "$2", "example": "2.4 MB" },
+      "pages": { "content": "$3", "example": "12" }
+    }
+  },
+  "targetLabel": {
+    "message": "Make it smaller than"
+  },
+  "targetOther": {
+    "message": "Other"
+  },
+  "targetInvalid": {
+    "message": "Enter a size of at least 10 KB."
+  },
+  "compress": {
+    "message": "Compress"
+  },
+  "stepLossless": {
+    "message": "Saving the file more compactly..."
+  },
+  "stepImages": {
+    "message": "Shrinking the photos inside the PDF..."
+  },
+  "stepPages": {
+    "message": "Turning pages into pictures: page $PAGE$ of $PAGES$",
+    "placeholders": {
+      "page": { "content": "$1", "example": "3" },
+      "pages": { "content": "$2", "example": "12" }
+    }
+  },
+  "doneFits": {
+    "message": "Done: $BEFORE$ is now $AFTER$.",
+    "placeholders": {
+      "before": { "content": "$1", "example": "2.4 MB" },
+      "after": { "content": "$2", "example": "187 KB" }
+    }
+  },
+  "doneUnchanged": {
+    "message": "This file is $SIZE$, already under the limit. Nothing to do.",
+    "placeholders": { "size": { "content": "$1", "example": "150 KB" } }
+  },
+  "doneTooBig": {
+    "message": "Could not get it under $TARGET$. The smallest version is $SIZE$.",
+    "placeholders": {
+      "target": { "content": "$1", "example": "100 KB" },
+      "size": { "content": "$2", "example": "143 KB" }
+    }
+  },
+  "download": {
+    "message": "Download"
+  },
+  "warnPages": {
+    "message": "To fit, every page was saved as a picture. Text can no longer be selected, searched or copied."
+  },
+  "checkPreview": {
+    "message": "Check that the first page is still easy to read:"
+  }
+}

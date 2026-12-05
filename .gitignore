@@ -1,0 +1,8 @@
+node_modules/
+.output/
+.wxt/
+*.log
+.playwright-mcp/
+.claude/
+# Store credentials from `wxt submit init`. Never commit.
+.env*

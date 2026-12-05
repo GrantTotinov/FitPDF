@@ -1,0 +1,45 @@
+{
+  "name": "fitpdf",
+  "description": "Photos to PDF, merge PDFs and compress a PDF to an exact size. Runs on your device, files are never uploaded.",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "dev": "wxt",
+    "dev:firefox": "wxt -b firefox --mv3",
+    "build": "pnpm build:chrome && pnpm build:edge && pnpm build:firefox",
+    "build:chrome": "wxt build",
+    "build:edge": "wxt build -b edge",
+    "build:firefox": "wxt build -b firefox --mv3",
+    "zip": "wxt zip && wxt zip -b edge && wxt zip -b firefox --mv3",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "e2e": "wxt build && node scripts/e2e.ts",
+    "postinstall": "wxt prepare"
+  },
+  "dependencies": {
+    "@cantoo/pdf-lib": "2.11.1",
+    "html-entities": "^2.6.0",
+    "pdfjs-dist": "6.5.438"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^26.6.6",
+    "eslint": "^10.14.0",
+    "playwright": "1.65.0",
+    "prettier": "^3.10.0",
+    "typescript": "~6.0.3",
+    "typescript-eslint": "^8.72.2",
+    "vitest": "^5.1.0",
+    "wxt": "^0.21.5"
+  },
+  "packageManager": "pnpm@12.14.0"
+}

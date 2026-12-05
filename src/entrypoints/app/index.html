@@ -1,0 +1,117 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>FitPDF</title>
+  </head>
+  <body>
+    <header class="top">
+      <h1>FitPDF</h1>
+      <span class="muted" data-i18n="tagline"></span>
+    </header>
+    <nav class="tabs">
+      <a href="#photos" data-i18n="toolPhotos"></a>
+      <a href="#merge" data-i18n="toolMerge"></a>
+      <a href="#compress" data-i18n="toolCompress"></a>
+    </nav>
+    <main>
+      <section id="photos" class="tool" hidden></section>
+      <section id="merge" class="tool" hidden></section>
+      <section id="compress" class="tool" hidden>
+        <p class="muted" data-i18n="compressHint"></p>
+        <label class="drop">
+          <input type="file" accept="application/pdf,.pdf" class="visually-hidden" />
+          <span data-i18n="compressDrop"></span>
+          <span class="button" data-i18n="compressChoose"></span>
+        </label>
+        <p class="file-info" hidden></p>
+        <fieldset class="targets">
+          <legend data-i18n="targetLabel"></legend>
+          <span class="presets"></span>
+          <label class="chip">
+            <input type="radio" name="target" value="other" />
+            <span data-i18n="targetOther"></span>
+          </label>
+          <span class="custom" hidden>
+            <input type="number" min="10" step="any" class="custom-value" />
+            <select class="custom-unit">
+              <option>KB</option>
+              <option>MB</option>
+            </select>
+          </span>
+        </fieldset>
+        <div class="actions">
+          <button type="button" class="primary go" data-i18n="compress" disabled></button>
+        </div>
+        <p class="status" role="status"></p>
+        <div class="result" hidden>
+          <p class="summary"></p>
+          <p class="notice warn" data-i18n="warnPages" hidden></p>
+          <div class="actions">
+            <button type="button" class="primary save" data-i18n="download"></button>
+          </div>
+          <div class="preview-box">
+            <p class="muted" data-i18n="checkPreview"></p>
+            <div class="preview"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Photos to PDF and Merge PDF: the same tool, filled in by builder.ts. -->
+    <template id="builder">
+      <p class="muted" data-key="hint"></p>
+      <label class="drop">
+        <input type="file" multiple class="visually-hidden" />
+        <span data-key="drop"></span>
+        <span class="button" data-key="choose"></span>
+      </label>
+      <ul class="notice error skipped" hidden></ul>
+      <p class="muted order-hint" data-i18n="orderHint" hidden></p>
+      <ol class="pages"></ol>
+      <div class="options" hidden>
+        <fieldset>
+          <legend data-i18n="pageSize"></legend>
+          <label class="chip">
+            <input type="radio" name="size" value="a4" checked />
+            <span data-i18n="sizeA4"></span>
+          </label>
+          <label class="chip">
+            <input type="radio" name="size" value="letter" />
+            <span data-i18n="sizeLetter"></span>
+          </label>
+          <label class="chip">
+            <input type="radio" name="size" value="image" />
+            <span data-i18n="sizeImage"></span>
+          </label>
+        </fieldset>
+        <fieldset>
+          <legend data-i18n="margin"></legend>
+          <label class="chip">
+            <input type="radio" name="margin" value="none" checked />
+            <span data-i18n="marginNone"></span>
+          </label>
+          <label class="chip">
+            <input type="radio" name="margin" value="small" />
+            <span data-i18n="marginSmall"></span>
+          </label>
+          <label class="chip">
+            <input type="radio" name="margin" value="large" />
+            <span data-i18n="marginLarge"></span>
+          </label>
+        </fieldset>
+      </div>
+      <div class="actions">
+        <button type="button" class="primary make" data-i18n="makePdf" disabled></button>
+        <button type="button" class="clear" data-i18n="startOver" hidden></button>
+      </div>
+      <p class="status" role="status"></p>
+      <p class="done actions" hidden>
+        <button type="button" class="link-button again" data-i18n="downloadAgain"></button>
+        <button type="button" class="link-button shrink" data-i18n="makeSmaller"></button>
+      </p>
+    </template>
+    <script type="module" src="./main.ts"></script>
+  </body>
+</html>
