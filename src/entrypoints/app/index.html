@@ -7,7 +7,7 @@
   </head>
   <body>
     <header class="top">
-      <h1>FitPDF</h1>
+      <h1><img src="/icon/32.png" alt="" width="28" height="28" />FitPDF</h1>
       <span class="muted" data-i18n="tagline"></span>
     </header>
     <nav class="tabs">
@@ -16,6 +16,11 @@
       <a href="#compress" data-i18n="toolCompress"></a>
     </nav>
     <main>
+      <p id="review" class="notice" hidden>
+        <span data-i18n="reviewPrompt"></span>
+        <a id="review-link" target="_blank" rel="noopener" data-i18n="reviewLink"></a>
+        <button type="button" class="link-button" id="review-dismiss" data-i18n="dismiss"></button>
+      </p>
       <section id="photos" class="tool" hidden></section>
       <section id="merge" class="tool" hidden></section>
       <section id="compress" class="tool" hidden>
@@ -43,6 +48,7 @@
         </fieldset>
         <div class="actions">
           <button type="button" class="primary go" data-i18n="compress" disabled></button>
+          <button type="button" class="stop" data-i18n="stop" hidden></button>
         </div>
         <p class="status" role="status"></p>
         <div class="result" hidden>
@@ -58,6 +64,39 @@
         </div>
       </section>
     </main>
+    <footer class="foot">
+      <section class="support">
+        <h2 data-i18n="supportTitle"></h2>
+        <p class="muted" data-i18n="supportText"></p>
+        <div class="actions">
+          <a class="support-button" id="coffee" target="_blank" rel="noopener">
+            <span aria-hidden="true">☕</span> <span data-i18n="buyCoffee"></span>
+          </a>
+          <a
+            class="support-button"
+            id="sponsor"
+            target="_blank"
+            rel="noopener"
+            data-i18n="supportLink"
+          ></a>
+          <a class="support-button" id="star" target="_blank" rel="noopener">
+            <span aria-hidden="true">⭐</span> <span data-i18n="starGithub"></span>
+          </a>
+        </div>
+      </section>
+      <p class="muted">
+        <span data-i18n="moreFromDeveloper"></span>:
+        <a id="ai-exporter" target="_blank" rel="noopener">AI Exporter</a>,
+        <a id="plainsight" target="_blank" rel="noopener">PlainSight</a>,
+        <a id="pixelsave" target="_blank" rel="noopener">PixelSave</a>,
+        <a id="popless" target="_blank" rel="noopener">Popless</a>
+      </p>
+      <p class="muted">
+        <span id="version"></span> ·
+        <a id="source" target="_blank" rel="noopener" data-i18n="sourceCode"></a> ·
+        <a id="report" target="_blank" rel="noopener" data-i18n="reportProblem"></a>
+      </p>
+    </footer>
 
     <!-- Photos to PDF and Merge PDF: the same tool, filled in by builder.ts. -->
     <template id="builder">
@@ -74,22 +113,22 @@
         <fieldset>
           <legend data-i18n="pageSize"></legend>
           <label class="chip">
-            <input type="radio" name="size" value="a4" checked />
+            <input type="radio" name="pageSize" value="a4" />
             <span data-i18n="sizeA4"></span>
           </label>
           <label class="chip">
-            <input type="radio" name="size" value="letter" />
+            <input type="radio" name="pageSize" value="letter" />
             <span data-i18n="sizeLetter"></span>
           </label>
           <label class="chip">
-            <input type="radio" name="size" value="image" />
+            <input type="radio" name="pageSize" value="image" />
             <span data-i18n="sizeImage"></span>
           </label>
         </fieldset>
         <fieldset>
           <legend data-i18n="margin"></legend>
           <label class="chip">
-            <input type="radio" name="margin" value="none" checked />
+            <input type="radio" name="margin" value="none" />
             <span data-i18n="marginNone"></span>
           </label>
           <label class="chip">

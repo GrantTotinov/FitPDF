@@ -23,7 +23,8 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "e2e": "wxt build && node scripts/e2e.ts",
-    "postinstall": "wxt prepare"
+    "postinstall": "wxt prepare",
+    "store:assets": "node scripts/store-assets.ts"
   },
   "dependencies": {
     "@cantoo/pdf-lib": "2.11.1",

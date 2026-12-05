@@ -6,7 +6,7 @@ Get your files ready to upload: make a PDF from photos, merge PDFs, and compress
 - **Merge PDF:** combine PDF files and photos. See every page, change the order, rotate or remove pages.
 - **Compress PDF to a size:** 100 KB, 200 KB, 500 KB, 1 MB, 2 MB or your own number. FitPDF tries the gentlest way first: text stays text whenever possible. If pages have to be turned into pictures to fit, it tells you and shows you the result first.
 - **No upload, no limits:** everything runs in your browser. No account, no daily limit, no watermark.
-- **No permissions:** FitPDF cannot read the websites you visit. It only sees the files you give it.
+- **No access to websites:** FitPDF cannot read the sites you visit. It only sees the files you give it, and its one permission stores your last choices.
 
 Built for Chrome, Edge and Firefox (Manifest V3).
 

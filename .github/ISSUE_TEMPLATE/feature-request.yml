@@ -1,0 +1,14 @@
+name: Feature request
+description: Suggest an improvement.
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        FitPDF has a single purpose: getting PDF files ready to upload, on your device. Requests outside that scope (editing text, signing, converting to Word) will likely be declined to keep the extension simple.
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like FitPDF to do?
+    validations:
+      required: true

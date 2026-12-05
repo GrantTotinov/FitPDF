@@ -47,10 +47,12 @@ async function photoPdf(photos: Buffer[]) {
 }
 
 /** A PDF whose picture is not a JPEG (PNG, so Flate): only turning pages into pictures helps. */
-async function pngPdf(png: Buffer) {
+async function pngPdf(png: Buffer, pages = 1) {
   const doc = await PDFDocument.create();
   const image = await doc.embedPng(png);
-  doc.addPage([595, 842]).drawImage(image, { x: 0, y: 0, width: 595, height: 842 });
+  for (let i = 0; i < pages; i++) {
+    doc.addPage([595, 842]).drawImage(image, { x: 0, y: 0, width: 595, height: 842 });
+  }
   return Buffer.from(await doc.save());
 }
 
@@ -152,8 +154,9 @@ try {
     const { name, doc } = await save('photos');
     assert.equal(name, 'IMG_0001.pdf');
     assert.equal(doc.getPageCount(), 3);
-    // A4 laid out for the stored pixels: the JPEG and WebP are wide, the PNG tall.
-    assert.deepEqual(widths(doc), [842, 842, 595]);
+    // Playwright's browser is en-US, so the paper is Letter. Laid out for the stored pixels: the
+    // JPEG and WebP are wide, the PNG tall.
+    assert.deepEqual(widths(doc), [792, 792, 612]);
     assert.deepEqual(turns(doc), [90, 0, 90]);
   });
 
@@ -226,6 +229,31 @@ try {
   });
 
   await check(
+    'review prompt: shown after the third saved PDF, gone for good when dismissed',
+    async () => {
+      assert.equal(await page.isVisible('#review'), true);
+      await page.click('#review-dismiss');
+      await page.reload();
+      await page.locator('#compress .presets input').first().waitFor({ state: 'attached' });
+      assert.equal(await page.isVisible('#review'), false);
+    },
+  );
+
+  await check('compress: Stop ends a long run', async () => {
+    await page.goto(`${appUrl}#compress`);
+    const original = await pngPdf(await image(1240, 1754, 'image/png'), 6);
+    await page.setInputFiles('#compress input[type=file]', [pdfFile('long.pdf', original)]);
+    await page.locator('#compress .file-info').waitFor();
+    await page.locator('#compress .chip', { hasText: '50 KB' }).locator('input').check();
+    await page.click('#compress .go');
+    await page.locator('#compress .status', { hasText: 'Turning pages' }).waitFor();
+    await page.click('#compress .stop');
+    await page.locator('#compress .status', { hasText: 'Stopped.' }).waitFor();
+    assert.equal(await page.isVisible('#compress .result'), false);
+    assert.equal(await page.isEnabled('#compress .go'), true);
+  });
+
+  await check(
     'compress: pages become pictures when nothing else fits, with a warning',
     async () => {
       const original = await pngPdf(await image(1240, 1754, 'image/png'));
@@ -261,6 +289,26 @@ try {
       page.click('#compress .save'),
     ]);
     assert.ok((await read(download)).length < original.length);
+  });
+
+  await check('choices are remembered after a reload', async () => {
+    await page.goto(`${appUrl}#photos`);
+    await page.reload();
+    const png = { name: 'a.png', mimeType: 'image/png', buffer: await image(30, 40, 'image/png') };
+    await page.setInputFiles('#photos input[type=file]', [png]);
+    await waitForCards('photos', 1);
+    await page.check('#photos input[value=letter]');
+    await page.check('#photos input[value=small]');
+    await page.reload();
+    await page.setInputFiles('#photos input[type=file]', [png]);
+    await waitForCards('photos', 1);
+    assert.equal(await page.isChecked('#photos input[value=letter]'), true);
+    assert.equal(await page.isChecked('#photos input[value=small]'), true);
+    assert.equal(await page.isChecked('#merge input[value=letter]'), true);
+    // The last target was 10 KB, typed in (the impossible target check).
+    assert.equal(await page.isChecked('#compress input[value=other]'), true);
+    assert.equal(await page.inputValue('#compress .custom-value'), '10');
+    assert.equal(await page.inputValue('#compress .custom-unit'), 'KB');
   });
 
   await check('no errors in the console', async () => {
