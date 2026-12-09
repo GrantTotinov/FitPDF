@@ -1,0 +1,306 @@
+{
+  "extName": {
+    "message": "FitPDF: JPGをPDFに変換・PDF結合・PDFをKB単位で圧縮（オフライン）"
+  },
+  "extDescription": {
+    "message": "写真からPDFを作成、PDFを結合、PDFを200KBなど指定サイズまで圧縮。オフラインで動作し、ファイルはアップロードされません。"
+  },
+  "tagline": {
+    "message": "ファイルはこのパソコンから出ません。アップロードは一切ありません。"
+  },
+  "toolsLabel": {
+    "message": "ツール"
+  },
+  "toolPhotos": {
+    "message": "写真をPDFに"
+  },
+  "toolMerge": {
+    "message": "PDFを結合"
+  },
+  "toolCompress": {
+    "message": "PDFを圧縮"
+  },
+  "photosHint": {
+    "message": "写真を追加して並べ替え、1つのPDFとして保存します。"
+  },
+  "photosDrop": {
+    "message": "ここに写真をドロップ、または"
+  },
+  "photosChoose": {
+    "message": "写真を選択"
+  },
+  "mergeHint": {
+    "message": "PDFファイルを追加してページを並べ替え、1つのPDFとして保存します。写真も追加できます。"
+  },
+  "mergeDrop": {
+    "message": "ここにPDFファイルをドロップ、または"
+  },
+  "mergeChoose": {
+    "message": "PDFファイルを選択"
+  },
+  "orderHint": {
+    "message": "ページをドラッグして順番を変えられます。"
+  },
+  "pageSize": {
+    "message": "用紙サイズ"
+  },
+  "sizeA4": {
+    "message": "A4"
+  },
+  "sizeLetter": {
+    "message": "レター"
+  },
+  "sizeImage": {
+    "message": "写真と同じ"
+  },
+  "margin": {
+    "message": "余白"
+  },
+  "marginNone": {
+    "message": "なし"
+  },
+  "marginSmall": {
+    "message": "狭い"
+  },
+  "marginLarge": {
+    "message": "広い"
+  },
+  "makePdf": {
+    "message": "PDFとして保存"
+  },
+  "startOver": {
+    "message": "最初からやり直す"
+  },
+  "rotate": {
+    "message": "回転"
+  },
+  "moveEarlier": {
+    "message": "前へ移動"
+  },
+  "moveLater": {
+    "message": "後ろへ移動"
+  },
+  "remove": {
+    "message": "削除"
+  },
+  "pageLabel": {
+    "message": "$NAME$、$PAGE$ ページ",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "report.pdf"
+      },
+      "page": {
+        "content": "$2",
+        "example": "3"
+      }
+    }
+  },
+  "skippedPassword": {
+    "message": "$NAME$ はパスワードで保護されているため、追加されませんでした。",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "bank.pdf"
+      }
+    }
+  },
+  "skippedBroken": {
+    "message": "$NAME$ を開けなかったため、追加されませんでした。",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "photo.heic"
+      }
+    }
+  },
+  "opening": {
+    "message": "$NAME$ を開いています...",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "report.pdf"
+      }
+    }
+  },
+  "making": {
+    "message": "PDFを作成しています..."
+  },
+  "saved": {
+    "message": "$NAME$（$SIZE$）をダウンロードに保存しました。",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "photos.pdf"
+      },
+      "size": {
+        "content": "$2",
+        "example": "2.4 MB"
+      }
+    }
+  },
+  "downloadAgain": {
+    "message": "もう一度ダウンロード"
+  },
+  "makeSmaller": {
+    "message": "もっと小さいファイルが必要ですか？圧縮する"
+  },
+  "failed": {
+    "message": "問題が発生しました: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "Invalid PDF structure"
+      }
+    }
+  },
+  "compressHint": {
+    "message": "サイズ制限のあるアップロードフォームに収まるよう、PDFを小さくします。"
+  },
+  "compressDrop": {
+    "message": "ここにPDFをドロップ、または"
+  },
+  "compressChoose": {
+    "message": "PDFを選択"
+  },
+  "fileInfo": {
+    "message": "$NAME$: $SIZE$、$PAGES$ ページ",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "report.pdf"
+      },
+      "size": {
+        "content": "$2",
+        "example": "2.4 MB"
+      },
+      "pages": {
+        "content": "$3",
+        "example": "12"
+      }
+    }
+  },
+  "targetLabel": {
+    "message": "次のサイズより小さく"
+  },
+  "targetOther": {
+    "message": "その他"
+  },
+  "targetInvalid": {
+    "message": "10 KB 以上のサイズを入力してください。"
+  },
+  "compress": {
+    "message": "圧縮"
+  },
+  "stepLossless": {
+    "message": "ファイルをコンパクトに保存しています..."
+  },
+  "stepImages": {
+    "message": "PDF内の写真を縮小しています..."
+  },
+  "stepPages": {
+    "message": "ページを画像に変換しています: $PAGES$ ページ中 $PAGE$ ページ目",
+    "placeholders": {
+      "page": {
+        "content": "$1",
+        "example": "3"
+      },
+      "pages": {
+        "content": "$2",
+        "example": "12"
+      }
+    }
+  },
+  "doneFits": {
+    "message": "完了: $BEFORE$ が $AFTER$ になりました。",
+    "placeholders": {
+      "before": {
+        "content": "$1",
+        "example": "2.4 MB"
+      },
+      "after": {
+        "content": "$2",
+        "example": "187 KB"
+      }
+    }
+  },
+  "doneUnchanged": {
+    "message": "このファイルは $SIZE$ で、すでに上限以下です。処理は不要です。",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "150 KB"
+      }
+    }
+  },
+  "doneTooBig": {
+    "message": "$TARGET$ 未満にできませんでした。最小のバージョンは $SIZE$ です。",
+    "placeholders": {
+      "target": {
+        "content": "$1",
+        "example": "100 KB"
+      },
+      "size": {
+        "content": "$2",
+        "example": "143 KB"
+      }
+    }
+  },
+  "download": {
+    "message": "ダウンロード"
+  },
+  "warnPages": {
+    "message": "サイズに収めるため、各ページを画像として保存しました。テキストの選択、検索、コピーはできなくなります。"
+  },
+  "checkPreview": {
+    "message": "1ページ目が読みやすいか確認してください:"
+  },
+  "stop": {
+    "message": "中止"
+  },
+  "stopped": {
+    "message": "中止しました。"
+  },
+  "reviewPrompt": {
+    "message": "FitPDF は役に立っていますか？"
+  },
+  "reviewLink": {
+    "message": "レビューを書く"
+  },
+  "dismiss": {
+    "message": "閉じる"
+  },
+  "supportTitle": {
+    "message": "FitPDF を支援"
+  },
+  "supportText": {
+    "message": "FitPDF は無料のオープンソースで、広告もトラッキングもありません。時間の節約に役立ったら、開発を支援していただけます。"
+  },
+  "buyCoffee": {
+    "message": "コーヒーをおごる"
+  },
+  "supportLink": {
+    "message": "GitHub でスポンサーになる"
+  },
+  "starGithub": {
+    "message": "GitHub でスター"
+  },
+  "moreFromDeveloper": {
+    "message": "開発者のほかの拡張機能"
+  },
+  "version": {
+    "message": "バージョン $VERSION$",
+    "placeholders": {
+      "version": {
+        "content": "$1",
+        "example": "1.0.0"
+      }
+    }
+  },
+  "sourceCode": {
+    "message": "ソースコード"
+  },
+  "reportProblem": {
+    "message": "問題を報告"
+  }
+}

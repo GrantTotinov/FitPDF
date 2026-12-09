@@ -6,3 +6,6 @@ node_modules/
 .claude/
 # Store credentials from `wxt submit init`. Never commit.
 .env*
+# Copied from store/ when the site is published (.github/workflows/pages.yml)
+site/icon.svg
+site/og.png

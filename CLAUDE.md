@@ -4,7 +4,7 @@ Cross-browser extension: a local PDF kit for getting files ready to upload. Thre
 
 ## Working rules
 
-- Work milestone by milestone. At the end of each one: everything builds, tests pass, short summary, list what is unverified, wait for Grant's review.
+- Work milestone by milestone. At the end of each one: everything builds, tests pass, short summary, list what is unverified. On 2026-12-05 Grant asked to go through M2 to M5 without waiting for review in between: commit each milestone on a branch, open a PR at the end.
 - Never give time estimates.
 - Ask before adding a dependency not already in package.json.
 - No network requests at all: no analytics, telemetry, remote config or remote code. PDF.js and its decoders ship inside the package.
@@ -25,12 +25,14 @@ Cross-browser extension: a local PDF kit for getting files ready to upload. Thre
 ## Architecture (decided in M1)
 
 - WXT, MV3 for Chrome, Edge and Firefox (`--mv3`). One vanilla TS page, `app.html`, with three tabs (`#photos`, `#merge`, `#compress`). The toolbar button opens it in a tab (a popup would close when the file picker opens); it also opens once on install.
-- **No permissions and no host access.** Files come from the picker or drag and drop, results are saved with an `<a download>` click. CSP adds only `'wasm-unsafe-eval'` for the PDF.js decoders.
+- **Only `storage`, no host access.** Files come from the picker or drag and drop, results are saved with an `<a download>` click. CSP adds only `'wasm-unsafe-eval'` for the PDF.js decoders.
 - Libraries: `@cantoo/pdf-lib` (MIT, maintained fork of pdf-lib: decrypts PDFs that are only locked against editing, more robust parsing) builds PDFs; `pdfjs-dist` (Apache-2.0) opens and draws them. `wxt.config.ts` copies the PDF.js worker, wasm decoders, fonts, character maps and licenses into `pdfjs/` (QuickJS left out).
 - Photos to PDF and Merge PDF are one builder (`app/builder.ts`, two instances; both accept photos and PDFs). Pages are cards: rotate, move, remove, drag to reorder. Pages of one source are copied in one `copyPages` call, so shared fonts are copied once.
 - Photos (`lib/images.ts`): PNG and upright or turned JPEG go in unchanged; the EXIF turn becomes the page rotation and the EXIF tag is reset (`lib/jpeg.ts`). WebP, GIF, BMP, AVIF and mirrored photos are redrawn as JPEG 0.92. Page size A4 / Letter / same as photo (96 dpi), paper turns to match the photo, margin none / small / large.
 - Compress (`lib/compress.ts`), gentlest first, returns the first result under the target or the smallest it made: 1. save again compactly, 2. shrink the plain RGB/gray JPEG photos inside the PDF (text stays text; masks, CMYK and non-JPEG images are left alone), 3. turn every page into a JPEG at the same page size (text no longer selectable: the UI warns and shows a preview of page 1). Steps 2 and 3 binary-search a 10-level ladder (`lib/fit.ts`, from PixelSave). KB and MB are decimal, so a file under the target passes sites that count either way. A file that fits is downloaded right away; one that does not fit waits for a button.
 - Password-protected PDFs and files that do not open are listed as "not added" and skipped.
+- Remembered choices (`lib/settings.ts`, `storage.sync`, schema version + `migrate()`): page size, margin, target. Defaults: Letter where it is the norm (US, CA, MX, PH...: from `navigator.language`), A4 elsewhere; no margin; 200 KB. Presets 50, 100, 200, 300, 500 KB, 1, 2 MB (the sizes upload forms ask for, especially in India).
+- Review prompt in the page after the third saved PDF (`storage.local` counter), dismissable forever. Footer: coffee/Sponsors/star, the other four extensions, version, source, report link (version/browser/language only). Stop button for compress (`AbortSignal` checked between photos and pages).
 
 ## Testing
 
@@ -41,10 +43,10 @@ Cross-browser extension: a local PDF kit for getting files ready to upload. Thre
 ## Milestones
 
 - **M0 Scaffold + M1 MVP: done.** The three tools, page cards with rotate/move/remove/drag, EXIF handling, locked and broken files skipped, compress in three steps with presets and a custom size, "Need a smaller file? Compress it" from the builder, unit + e2e tests, CI.
-- **M2 UI.** Icon. Remember page size, margin and target (`storage`: the only permission to add). Review prompt after the third successful download (in the page, never a notification), report link with version/browser/language only, coffee/Sponsors, links to the other extensions, issue templates. Cancel button for long compressions. Check the chunk size of `app.js` (pdf-lib + PDF.js, about 1 MB).
-- **M3 i18n.** English, Bulgarian, Hindi, Spanish, Portuguese (BR) and Indonesian first (PDF tools are searched most in India and Latin America), then the 19 locales of the other extensions.
-- **M4 Cross-browser.** `pnpm e2e:edge` and `pnpm e2e:firefox` copied from PixelSave. Firefox: module worker, wasm decoders and `<a download>` from the extension page.
-- **M5 Store packaging.** Store images, listing (key phrases: jpg to pdf, merge pdf, compress pdf, compress pdf to 200kb, pdf offline; each at most 5 times, no competitor names, no keyword lists), privacy, "no permissions" as the trust point, RELEASING, release and submit workflows. Small static site with long-tail pages ("Compress a PDF to 200 KB for ...", one in Bulgarian), each linking to the store.
+- **M2 UI: done.** Icon (`store/icon.svg` -> `public/icon/*.png` via `pnpm store:assets`), remembered choices with locale defaults, review prompt, footer links, Stop, issue templates. 11 e2e checks.
+- **M3 i18n: done.** 19 locales (bg de en es fr hi id it ja ko nl pl pt_BR ru tr uk vi zh_CN zh_TW); support, review and report strings shared with PixelSave. The store name and description use the local search words (КБ, Ko); the UI always shows KB/MB like the upload forms do. Register: formal (Sie, vous, вы, Anda, siz) except es, it, nl, pl, which use the informal form like PixelSave.
+- **M4 Cross-browser: done.** `pnpm e2e:edge` (the 11 Chromium checks in the installed Edge) and `pnpm e2e:firefox` (WebDriver BiDi, 6 checks, in CI too; files go in through a DataTransfer, downloads are read from the profile). Found and fixed: PDF.js display rendering waits for animation frames, so turning pages into pictures stopped while the tab was in the background; pages are now rendered with the print intent.
+- **M5 Store packaging: done.** `store/listing/<locale>.md` (19, title and short description = `extName`/`extDescription`, checked by `test/listing.test.ts`: FitPDF, JPG, KB at most 5 times), `store/privacy.md` (justifications, AMO reviewer notes), `PRIVACY.md`, `store/assets/` from `pnpm store:assets` (real runs with drawn sample documents), `docs/RELEASING.md`, release and submit workflows. Static site in `site/` (landing, compress to 200 KB / 100 KB, JPG to PDF, merge PDF, Bulgarian page; `test/site.test.ts`), published by `.github/workflows/pages.yml` once Pages is set to "GitHub Actions". Store links on the site and in the README point to the README until the stores approve (see RELEASING "After the first approval").
 - **Later (v1.1+).** PDF to JPG, split PDF, HEIC to PDF (iPhone photos), page numbers. Ghostscript-WASM compresses better without losing text, but is AGPL-3.0: only if the repo moves to AGPL.
 
 ## Known limits (ponytail comments in code)
@@ -54,9 +56,7 @@ Cross-browser extension: a local PDF kit for getting files ready to upload. Thre
 - WebP, GIF and mirrored photos lose a little quality (redrawn as JPEG 0.92).
 - Merge keeps page content and annotations, but not bookmarks or the interactive form of the source PDFs. PDFs that PDF.js opens but pdf-lib cannot parse are skipped (they could be added as pictures).
 
-## Open decisions for Grant
+## Decided by Grant (2026-12-05)
 
-1. Final name (working name: FitPDF; alternative from the note: DocFit; "PDFfit" is taken). Check Chrome Web Store, Edge Add-ons, Firefox AMO and EUIPO/USPTO.
-2. Whether the GitHub repo is public from day one (the "no upload" pitch is stronger with public code).
-3. Chrome Web Store publisher limit (2 by default since 20 Aug 2026): request an increase, or launch on Edge and Firefox first.
-4. Default target size (now 200 KB) and default page size (now A4, no margin).
+- Name: FitPDF. Public repo: https://github.com/GrantTotinov/FitPDF. Chrome Web Store publisher limit is 4 (more soon): no need to launch elsewhere first.
+- Defaults are Claude's call, aimed at what people search for.

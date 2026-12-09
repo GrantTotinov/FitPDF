@@ -7,7 +7,7 @@ const load = (locale: string): Messages =>
   JSON.parse(readFileSync(`${dir}/${locale}/messages.json`, 'utf8'));
 const en = load('en');
 const locales = readdirSync(dir);
-const PRIORITY = 'en'.split(' ');
+const PRIORITY = 'en bg hi es pt_BR id de fr it ja ko nl pl ru tr uk vi zh_CN zh_TW'.split(' ');
 
 describe('locales', () => {
   it('covers the priority locales', () => {

@@ -62,12 +62,14 @@ const smaller = (a: Result, b: Result) => (b.size < a.size ? b : a);
  * 1. save it again, compactly (nothing visible changes),
  * 2. shrink the photos inside it (text stays text),
  * 3. turn every page into a picture (text can no longer be selected).
- * Returns the first result that fits, or the smallest one it could make.
+ * Returns the first result that fits, or the smallest one it could make. `signal` stops it between
+ * two photos or two pages.
  */
 export async function compress(
   bytes: Uint8Array,
   target: number,
   progress: Progress,
+  signal?: AbortSignal,
 ): Promise<Result> {
   let best = result(bytes, 'unchanged');
   if (best.size <= target) return best;
@@ -82,7 +84,7 @@ export async function compress(
   if (images.length > 0) {
     progress('images');
     const shrunk = await fitSize(
-      (level) => shrinkImages(doc, images, IMAGE_LEVELS[level - 1]!),
+      (level) => shrinkImages(doc, images, IMAGE_LEVELS[level - 1]!, signal),
       IMAGE_LEVELS.length,
       target,
     );
@@ -90,7 +92,7 @@ export async function compress(
     if (best.size <= target) return best;
   }
 
-  return smaller(best, await rasterize(bytes, target, progress));
+  return smaller(best, await rasterize(bytes, target, progress, signal));
 }
 
 interface Image {
@@ -153,8 +155,10 @@ async function shrinkImages(
   doc: PDFDocument,
   images: Image[],
   [side, quality]: readonly [number, number],
+  signal?: AbortSignal,
 ): Promise<Result> {
   for (const img of images) {
+    signal?.throwIfAborted();
     const original = img.stream.getContents();
     const s = Math.min(1, side / Math.max(img.width, img.height));
     let stream = img.stream;
@@ -187,7 +191,12 @@ async function shrinkImages(
 }
 
 /** Every page becomes one JPEG, at the same page size. */
-async function rasterize(bytes: Uint8Array, target: number, progress: Progress) {
+async function rasterize(
+  bytes: Uint8Array,
+  target: number,
+  progress: Progress,
+  signal?: AbortSignal,
+) {
   const view = await openPdf(bytes);
   try {
     // ponytail: renders every page again for each try (about 4 tries). Keeping the canvases
@@ -197,6 +206,7 @@ async function rasterize(bytes: Uint8Array, target: number, progress: Progress) 
         const [dpi, quality] = PAGE_LEVELS[level - 1]!;
         const out = await PDFDocument.create({ updateMetadata: false });
         for (let n = 1; n <= view.numPages; n++) {
+          signal?.throwIfAborted();
           progress('pages', n, view.numPages);
           const { canvas, width, height } = await renderPage(view, n, (w, h) =>
             Math.min(dpi / 72, Math.sqrt(MAX_PAGE_PIXELS / (w * h))),

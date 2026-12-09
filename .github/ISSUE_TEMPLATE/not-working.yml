@@ -1,0 +1,27 @@
+name: A file does not work
+description: A PDF cannot be made, merged or compressed, or the result looks wrong.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. Please never attach private documents: describe the file instead (how many pages, scanned or typed, made by which app).
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Which tool did you use, what size did you choose, and what went wrong?
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: FitPDF version
+  - type: input
+    id: browser
+    attributes:
+      label: Browser
+  - type: input
+    id: language
+    attributes:
+      label: Browser UI language

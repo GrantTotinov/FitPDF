@@ -1,0 +1,306 @@
+{
+  "extName": {
+    "message": "FitPDF：JPG 轉 PDF、合併 PDF、PDF 壓縮到指定 KB（離線）"
+  },
+  "extDescription": {
+    "message": "用照片製作 PDF、合併 PDF，並把 PDF 壓縮到精確大小，例如 200 KB。離線運作，檔案絕不上傳。"
+  },
+  "tagline": {
+    "message": "檔案留在這台電腦上，不會上傳任何內容。"
+  },
+  "toolsLabel": {
+    "message": "工具"
+  },
+  "toolPhotos": {
+    "message": "照片轉 PDF"
+  },
+  "toolMerge": {
+    "message": "合併 PDF"
+  },
+  "toolCompress": {
+    "message": "壓縮 PDF"
+  },
+  "photosHint": {
+    "message": "加入照片，排好順序，然後儲存為一個 PDF。"
+  },
+  "photosDrop": {
+    "message": "將照片拖放到這裡，或"
+  },
+  "photosChoose": {
+    "message": "選擇照片"
+  },
+  "mergeHint": {
+    "message": "加入 PDF 檔案，整理頁面，然後儲存為一個 PDF。也可以加入照片。"
+  },
+  "mergeDrop": {
+    "message": "將 PDF 檔案拖放到這裡，或"
+  },
+  "mergeChoose": {
+    "message": "選擇 PDF 檔案"
+  },
+  "orderHint": {
+    "message": "拖曳頁面即可調整順序。"
+  },
+  "pageSize": {
+    "message": "頁面大小"
+  },
+  "sizeA4": {
+    "message": "A4"
+  },
+  "sizeLetter": {
+    "message": "Letter（美國）"
+  },
+  "sizeImage": {
+    "message": "與照片相同"
+  },
+  "margin": {
+    "message": "邊界"
+  },
+  "marginNone": {
+    "message": "無"
+  },
+  "marginSmall": {
+    "message": "小"
+  },
+  "marginLarge": {
+    "message": "大"
+  },
+  "makePdf": {
+    "message": "儲存為 PDF"
+  },
+  "startOver": {
+    "message": "重新開始"
+  },
+  "rotate": {
+    "message": "旋轉"
+  },
+  "moveEarlier": {
+    "message": "往前移"
+  },
+  "moveLater": {
+    "message": "往後移"
+  },
+  "remove": {
+    "message": "移除"
+  },
+  "pageLabel": {
+    "message": "$NAME$，第 $PAGE$ 頁",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "report.pdf"
+      },
+      "page": {
+        "content": "$2",
+        "example": "3"
+      }
+    }
+  },
+  "skippedPassword": {
+    "message": "$NAME$ 受密碼保護，未加入。",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "bank.pdf"
+      }
+    }
+  },
+  "skippedBroken": {
+    "message": "無法開啟 $NAME$，未加入。",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "photo.heic"
+      }
+    }
+  },
+  "opening": {
+    "message": "正在開啟 $NAME$...",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "report.pdf"
+      }
+    }
+  },
+  "making": {
+    "message": "正在製作 PDF..."
+  },
+  "saved": {
+    "message": "已將 $NAME$（$SIZE$）儲存到下載資料夾。",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "photos.pdf"
+      },
+      "size": {
+        "content": "$2",
+        "example": "2.4 MB"
+      }
+    }
+  },
+  "downloadAgain": {
+    "message": "再次下載"
+  },
+  "makeSmaller": {
+    "message": "需要更小的檔案？壓縮它"
+  },
+  "failed": {
+    "message": "發生錯誤：$ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "Invalid PDF structure"
+      }
+    }
+  },
+  "compressHint": {
+    "message": "把 PDF 壓縮到夠小，以便上傳到有大小限制的表單。"
+  },
+  "compressDrop": {
+    "message": "將 PDF 拖放到這裡，或"
+  },
+  "compressChoose": {
+    "message": "選擇 PDF"
+  },
+  "fileInfo": {
+    "message": "$NAME$：$SIZE$，共 $PAGES$ 頁",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "report.pdf"
+      },
+      "size": {
+        "content": "$2",
+        "example": "2.4 MB"
+      },
+      "pages": {
+        "content": "$3",
+        "example": "12"
+      }
+    }
+  },
+  "targetLabel": {
+    "message": "壓縮到小於"
+  },
+  "targetOther": {
+    "message": "其他"
+  },
+  "targetInvalid": {
+    "message": "請輸入至少 10 KB 的大小。"
+  },
+  "compress": {
+    "message": "壓縮"
+  },
+  "stepLossless": {
+    "message": "正在更精簡地儲存檔案..."
+  },
+  "stepImages": {
+    "message": "正在縮小 PDF 中的照片..."
+  },
+  "stepPages": {
+    "message": "正在將頁面轉為圖片：第 $PAGE$ 頁，共 $PAGES$ 頁",
+    "placeholders": {
+      "page": {
+        "content": "$1",
+        "example": "3"
+      },
+      "pages": {
+        "content": "$2",
+        "example": "12"
+      }
+    }
+  },
+  "doneFits": {
+    "message": "完成：$BEFORE$ 已縮小為 $AFTER$。",
+    "placeholders": {
+      "before": {
+        "content": "$1",
+        "example": "2.4 MB"
+      },
+      "after": {
+        "content": "$2",
+        "example": "187 KB"
+      }
+    }
+  },
+  "doneUnchanged": {
+    "message": "此檔案為 $SIZE$，已低於限制，不需處理。",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "150 KB"
+      }
+    }
+  },
+  "doneTooBig": {
+    "message": "無法壓縮到 $TARGET$ 以下。最小版本為 $SIZE$。",
+    "placeholders": {
+      "target": {
+        "content": "$1",
+        "example": "100 KB"
+      },
+      "size": {
+        "content": "$2",
+        "example": "143 KB"
+      }
+    }
+  },
+  "download": {
+    "message": "下載"
+  },
+  "warnPages": {
+    "message": "為了符合大小，每一頁都已儲存為圖片。文字將無法再選取、搜尋或複製。"
+  },
+  "checkPreview": {
+    "message": "請確認第一頁仍然清楚易讀："
+  },
+  "stop": {
+    "message": "停止"
+  },
+  "stopped": {
+    "message": "已停止。"
+  },
+  "reviewPrompt": {
+    "message": "FitPDF 好用嗎？"
+  },
+  "reviewLink": {
+    "message": "留下評論"
+  },
+  "dismiss": {
+    "message": "關閉"
+  },
+  "supportTitle": {
+    "message": "支持 FitPDF"
+  },
+  "supportText": {
+    "message": "FitPDF 免費且開放原始碼，沒有廣告，也不追蹤。如果它幫您節省了時間，歡迎支持開發。"
+  },
+  "buyCoffee": {
+    "message": "請我喝杯咖啡"
+  },
+  "supportLink": {
+    "message": "在 GitHub 上贊助"
+  },
+  "starGithub": {
+    "message": "在 GitHub 上加星"
+  },
+  "moreFromDeveloper": {
+    "message": "開發者的其他作品"
+  },
+  "version": {
+    "message": "版本 $VERSION$",
+    "placeholders": {
+      "version": {
+        "content": "$1",
+        "example": "1.0.0"
+      }
+    }
+  },
+  "sourceCode": {
+    "message": "原始碼"
+  },
+  "reportProblem": {
+    "message": "回報問題"
+  }
+}

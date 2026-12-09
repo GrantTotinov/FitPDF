@@ -1,0 +1,306 @@
+{
+  "extName": {
+    "message": "FitPDF: JPG'den PDF'e, PDF birleştirme, PDF sıkıştırma (KB, çevrimdışı)"
+  },
+  "extDescription": {
+    "message": "Fotoğraflardan PDF yapın, PDF'leri birleştirin, PDF'i 200 KB gibi tam bir boyuta sıkıştırın. Çevrimdışı çalışır, yükleme yok."
+  },
+  "tagline": {
+    "message": "Dosyalarınız bu bilgisayarda kalır. Hiçbir şey yüklenmez."
+  },
+  "toolsLabel": {
+    "message": "Araçlar"
+  },
+  "toolPhotos": {
+    "message": "Fotoğraftan PDF'e"
+  },
+  "toolMerge": {
+    "message": "PDF birleştir"
+  },
+  "toolCompress": {
+    "message": "PDF sıkıştır"
+  },
+  "photosHint": {
+    "message": "Fotoğraf ekleyin, sıraya koyun ve tek bir PDF olarak kaydedin."
+  },
+  "photosDrop": {
+    "message": "Fotoğrafları buraya bırakın veya"
+  },
+  "photosChoose": {
+    "message": "Fotoğraf seçin"
+  },
+  "mergeHint": {
+    "message": "PDF dosyaları ekleyin, sayfaları düzenleyin ve tek bir PDF olarak kaydedin. Fotoğraf da ekleyebilirsiniz."
+  },
+  "mergeDrop": {
+    "message": "PDF dosyalarını buraya bırakın veya"
+  },
+  "mergeChoose": {
+    "message": "PDF dosyası seçin"
+  },
+  "orderHint": {
+    "message": "Sırayı değiştirmek için sayfaları sürükleyin."
+  },
+  "pageSize": {
+    "message": "Sayfa boyutu"
+  },
+  "sizeA4": {
+    "message": "A4"
+  },
+  "sizeLetter": {
+    "message": "Letter (ABD)"
+  },
+  "sizeImage": {
+    "message": "Fotoğrafla aynı"
+  },
+  "margin": {
+    "message": "Kenar boşluğu"
+  },
+  "marginNone": {
+    "message": "Yok"
+  },
+  "marginSmall": {
+    "message": "Küçük"
+  },
+  "marginLarge": {
+    "message": "Büyük"
+  },
+  "makePdf": {
+    "message": "PDF olarak kaydet"
+  },
+  "startOver": {
+    "message": "Baştan başla"
+  },
+  "rotate": {
+    "message": "Döndür"
+  },
+  "moveEarlier": {
+    "message": "Öne taşı"
+  },
+  "moveLater": {
+    "message": "Arkaya taşı"
+  },
+  "remove": {
+    "message": "Kaldır"
+  },
+  "pageLabel": {
+    "message": "$NAME$, sayfa $PAGE$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "report.pdf"
+      },
+      "page": {
+        "content": "$2",
+        "example": "3"
+      }
+    }
+  },
+  "skippedPassword": {
+    "message": "$NAME$ parola korumalı olduğu için eklenmedi.",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "bank.pdf"
+      }
+    }
+  },
+  "skippedBroken": {
+    "message": "$NAME$ açılamadığı için eklenmedi.",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "photo.heic"
+      }
+    }
+  },
+  "opening": {
+    "message": "$NAME$ açılıyor...",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "report.pdf"
+      }
+    }
+  },
+  "making": {
+    "message": "PDF'iniz hazırlanıyor..."
+  },
+  "saved": {
+    "message": "$NAME$ ($SIZE$) indirilenlere kaydedildi.",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "photos.pdf"
+      },
+      "size": {
+        "content": "$2",
+        "example": "2.4 MB"
+      }
+    }
+  },
+  "downloadAgain": {
+    "message": "Yeniden indir"
+  },
+  "makeSmaller": {
+    "message": "Daha küçük bir dosya mı lazım? Sıkıştırın"
+  },
+  "failed": {
+    "message": "Bir sorun oluştu: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "Invalid PDF structure"
+      }
+    }
+  },
+  "compressHint": {
+    "message": "PDF'i, boyut sınırı olan bir yükleme formuna sığacak kadar küçültün."
+  },
+  "compressDrop": {
+    "message": "Bir PDF'i buraya bırakın veya"
+  },
+  "compressChoose": {
+    "message": "PDF seçin"
+  },
+  "fileInfo": {
+    "message": "$NAME$: $SIZE$, sayfa: $PAGES$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "report.pdf"
+      },
+      "size": {
+        "content": "$2",
+        "example": "2.4 MB"
+      },
+      "pages": {
+        "content": "$3",
+        "example": "12"
+      }
+    }
+  },
+  "targetLabel": {
+    "message": "Şundan küçük olsun"
+  },
+  "targetOther": {
+    "message": "Diğer"
+  },
+  "targetInvalid": {
+    "message": "En az 10 KB'lık bir boyut girin."
+  },
+  "compress": {
+    "message": "Sıkıştır"
+  },
+  "stepLossless": {
+    "message": "Dosya daha sıkı kaydediliyor..."
+  },
+  "stepImages": {
+    "message": "PDF içindeki fotoğraflar küçültülüyor..."
+  },
+  "stepPages": {
+    "message": "Sayfalar resme dönüştürülüyor: sayfa $PAGE$ / $PAGES$",
+    "placeholders": {
+      "page": {
+        "content": "$1",
+        "example": "3"
+      },
+      "pages": {
+        "content": "$2",
+        "example": "12"
+      }
+    }
+  },
+  "doneFits": {
+    "message": "Tamam: $BEFORE$ artık $AFTER$.",
+    "placeholders": {
+      "before": {
+        "content": "$1",
+        "example": "2.4 MB"
+      },
+      "after": {
+        "content": "$2",
+        "example": "187 KB"
+      }
+    }
+  },
+  "doneUnchanged": {
+    "message": "Bu dosya $SIZE$, zaten sınırın altında. Yapılacak bir şey yok.",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "150 KB"
+      }
+    }
+  },
+  "doneTooBig": {
+    "message": "$TARGET$ altına inilemedi. En küçük sürüm $SIZE$.",
+    "placeholders": {
+      "target": {
+        "content": "$1",
+        "example": "100 KB"
+      },
+      "size": {
+        "content": "$2",
+        "example": "143 KB"
+      }
+    }
+  },
+  "download": {
+    "message": "İndir"
+  },
+  "warnPages": {
+    "message": "Sığması için her sayfa resim olarak kaydedildi. Metin artık seçilemez, aranamaz veya kopyalanamaz."
+  },
+  "checkPreview": {
+    "message": "İlk sayfanın hâlâ kolay okunduğunu kontrol edin:"
+  },
+  "stop": {
+    "message": "Durdur"
+  },
+  "stopped": {
+    "message": "Durduruldu."
+  },
+  "reviewPrompt": {
+    "message": "FitPDF işinize yarıyor mu?"
+  },
+  "reviewLink": {
+    "message": "Değerlendirme yazın"
+  },
+  "dismiss": {
+    "message": "Kapat"
+  },
+  "supportTitle": {
+    "message": "FitPDF'i destekleyin"
+  },
+  "supportText": {
+    "message": "FitPDF ücretsiz ve açık kaynaktır, reklam ve takip içermez. Size zaman kazandırıyorsa geliştirilmesine destek olabilirsiniz."
+  },
+  "buyCoffee": {
+    "message": "Bana bir kahve ısmarla"
+  },
+  "supportLink": {
+    "message": "GitHub'da sponsor ol"
+  },
+  "starGithub": {
+    "message": "GitHub'da yıldız ver"
+  },
+  "moreFromDeveloper": {
+    "message": "Geliştiricinin diğer ürünleri"
+  },
+  "version": {
+    "message": "Sürüm $VERSION$",
+    "placeholders": {
+      "version": {
+        "content": "$1",
+        "example": "1.0.0"
+      }
+    }
+  },
+  "sourceCode": {
+    "message": "Kaynak kodu"
+  },
+  "reportProblem": {
+    "message": "Sorun bildir"
+  }
+}

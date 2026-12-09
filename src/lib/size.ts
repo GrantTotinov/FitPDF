@@ -6,7 +6,7 @@ export const KB = 1000;
 export const MB = 1000 * KB;
 
 /** The sizes upload forms ask for most. */
-export const PRESETS = [100 * KB, 200 * KB, 500 * KB, MB, 2 * MB];
+export const PRESETS = [50 * KB, 100 * KB, 200 * KB, 300 * KB, 500 * KB, MB, 2 * MB];
 
 /** Smallest target: below this even one page of text does not fit. */
 export const MIN_TARGET = 10 * KB;

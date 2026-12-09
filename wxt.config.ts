@@ -11,9 +11,10 @@ export default defineConfig({
     name: '__MSG_extName__',
     description: '__MSG_extDescription__',
     default_locale: 'en',
-    // No permissions and no host access: everything happens in the extension's own tab, files come
-    // from the file picker or drag and drop, results are saved with a download link.
-    permissions: [],
+    // storage only (remembered choices, no install warning). No host access: everything happens in
+    // the extension's own tab, files come from the file picker or drag and drop, results are saved
+    // with a download link.
+    permissions: ['storage'],
     action: { default_title: '__MSG_extName__' },
     // 'wasm-unsafe-eval' lets the bundled PDF.js decoders compile their WebAssembly (JPEG 2000,
     // JBIG2 and color profiles in scanned PDFs). It allows WebAssembly only, not eval, and only code

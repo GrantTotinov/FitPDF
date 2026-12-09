@@ -1,0 +1,306 @@
+{
+  "extName": {
+    "message": "FitPDF: JPG से PDF, PDF मर्ज करें, PDF को KB में कंप्रेस करें (ऑफ़लाइन)"
+  },
+  "extDescription": {
+    "message": "फ़ोटो से PDF बनाएं, PDF मर्ज करें और PDF को 200 KB जैसे सटीक साइज़ में कंप्रेस करें। ऑफ़लाइन चलता है, फ़ाइलें अपलोड नहीं होतीं।"
+  },
+  "tagline": {
+    "message": "आपकी फ़ाइलें इसी कंप्यूटर पर रहती हैं। कुछ भी अपलोड नहीं होता।"
+  },
+  "toolsLabel": {
+    "message": "टूल"
+  },
+  "toolPhotos": {
+    "message": "फ़ोटो से PDF"
+  },
+  "toolMerge": {
+    "message": "PDF मर्ज करें"
+  },
+  "toolCompress": {
+    "message": "PDF कंप्रेस करें"
+  },
+  "photosHint": {
+    "message": "फ़ोटो जोड़ें, उन्हें क्रम में लगाएं, फिर एक PDF के रूप में सेव करें।"
+  },
+  "photosDrop": {
+    "message": "फ़ोटो यहां छोड़ें, या"
+  },
+  "photosChoose": {
+    "message": "फ़ोटो चुनें"
+  },
+  "mergeHint": {
+    "message": "PDF फ़ाइलें जोड़ें, पेज क्रम में लगाएं, फिर एक PDF के रूप में सेव करें। आप फ़ोटो भी जोड़ सकते हैं।"
+  },
+  "mergeDrop": {
+    "message": "PDF फ़ाइलें यहां छोड़ें, या"
+  },
+  "mergeChoose": {
+    "message": "PDF फ़ाइलें चुनें"
+  },
+  "orderHint": {
+    "message": "क्रम बदलने के लिए पेज खींचें।"
+  },
+  "pageSize": {
+    "message": "पेज साइज़"
+  },
+  "sizeA4": {
+    "message": "A4"
+  },
+  "sizeLetter": {
+    "message": "Letter (US)"
+  },
+  "sizeImage": {
+    "message": "फ़ोटो जितना"
+  },
+  "margin": {
+    "message": "मार्जिन"
+  },
+  "marginNone": {
+    "message": "कोई नहीं"
+  },
+  "marginSmall": {
+    "message": "छोटा"
+  },
+  "marginLarge": {
+    "message": "बड़ा"
+  },
+  "makePdf": {
+    "message": "PDF के रूप में सेव करें"
+  },
+  "startOver": {
+    "message": "फिर से शुरू करें"
+  },
+  "rotate": {
+    "message": "घुमाएं"
+  },
+  "moveEarlier": {
+    "message": "पहले ले जाएं"
+  },
+  "moveLater": {
+    "message": "बाद में ले जाएं"
+  },
+  "remove": {
+    "message": "हटाएं"
+  },
+  "pageLabel": {
+    "message": "$NAME$, पेज $PAGE$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "report.pdf"
+      },
+      "page": {
+        "content": "$2",
+        "example": "3"
+      }
+    }
+  },
+  "skippedPassword": {
+    "message": "$NAME$ पासवर्ड से सुरक्षित है, इसलिए इसे नहीं जोड़ा गया।",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "bank.pdf"
+      }
+    }
+  },
+  "skippedBroken": {
+    "message": "$NAME$ नहीं खुल सकी, इसलिए इसे नहीं जोड़ा गया।",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "photo.heic"
+      }
+    }
+  },
+  "opening": {
+    "message": "$NAME$ खोली जा रही है...",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "report.pdf"
+      }
+    }
+  },
+  "making": {
+    "message": "आपका PDF बन रहा है..."
+  },
+  "saved": {
+    "message": "$NAME$ ($SIZE$) आपके डाउनलोड में सेव हो गया।",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "photos.pdf"
+      },
+      "size": {
+        "content": "$2",
+        "example": "2.4 MB"
+      }
+    }
+  },
+  "downloadAgain": {
+    "message": "फिर से डाउनलोड करें"
+  },
+  "makeSmaller": {
+    "message": "और छोटी फ़ाइल चाहिए? इसे कंप्रेस करें"
+  },
+  "failed": {
+    "message": "कुछ गड़बड़ हो गई: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "Invalid PDF structure"
+      }
+    }
+  },
+  "compressHint": {
+    "message": "साइज़ लिमिट वाले अपलोड फ़ॉर्म के लिए PDF को काफ़ी छोटा करें।"
+  },
+  "compressDrop": {
+    "message": "PDF यहां छोड़ें, या"
+  },
+  "compressChoose": {
+    "message": "PDF चुनें"
+  },
+  "fileInfo": {
+    "message": "$NAME$: $SIZE$, पेज: $PAGES$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "report.pdf"
+      },
+      "size": {
+        "content": "$2",
+        "example": "2.4 MB"
+      },
+      "pages": {
+        "content": "$3",
+        "example": "12"
+      }
+    }
+  },
+  "targetLabel": {
+    "message": "इससे छोटा करें"
+  },
+  "targetOther": {
+    "message": "अन्य"
+  },
+  "targetInvalid": {
+    "message": "कम से कम 10 KB का साइज़ डालें।"
+  },
+  "compress": {
+    "message": "कंप्रेस करें"
+  },
+  "stepLossless": {
+    "message": "फ़ाइल को ज़्यादा कॉम्पैक्ट तरीके से सेव किया जा रहा है..."
+  },
+  "stepImages": {
+    "message": "PDF के अंदर की फ़ोटो छोटी की जा रही हैं..."
+  },
+  "stepPages": {
+    "message": "पेजों को तस्वीर में बदला जा रहा है: पेज $PAGE$ / $PAGES$",
+    "placeholders": {
+      "page": {
+        "content": "$1",
+        "example": "3"
+      },
+      "pages": {
+        "content": "$2",
+        "example": "12"
+      }
+    }
+  },
+  "doneFits": {
+    "message": "हो गया: $BEFORE$ अब $AFTER$ है।",
+    "placeholders": {
+      "before": {
+        "content": "$1",
+        "example": "2.4 MB"
+      },
+      "after": {
+        "content": "$2",
+        "example": "187 KB"
+      }
+    }
+  },
+  "doneUnchanged": {
+    "message": "यह फ़ाइल $SIZE$ की है, पहले से लिमिट से कम। कुछ करने की ज़रूरत नहीं।",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "150 KB"
+      }
+    }
+  },
+  "doneTooBig": {
+    "message": "$TARGET$ से कम नहीं हो सका। सबसे छोटा वर्शन $SIZE$ का है।",
+    "placeholders": {
+      "target": {
+        "content": "$1",
+        "example": "100 KB"
+      },
+      "size": {
+        "content": "$2",
+        "example": "143 KB"
+      }
+    }
+  },
+  "download": {
+    "message": "डाउनलोड करें"
+  },
+  "warnPages": {
+    "message": "साइज़ में फ़िट करने के लिए हर पेज को तस्वीर के रूप में सेव किया गया। अब टेक्स्ट को चुना, खोजा या कॉपी नहीं किया जा सकता।"
+  },
+  "checkPreview": {
+    "message": "देख लें कि पहला पेज अभी भी आसानी से पढ़ा जा सकता है:"
+  },
+  "stop": {
+    "message": "रोकें"
+  },
+  "stopped": {
+    "message": "रोक दिया गया।"
+  },
+  "reviewPrompt": {
+    "message": "क्या FitPDF आपके काम आ रहा है?"
+  },
+  "reviewLink": {
+    "message": "समीक्षा लिखें"
+  },
+  "dismiss": {
+    "message": "बंद करें"
+  },
+  "supportTitle": {
+    "message": "FitPDF को सपोर्ट करें"
+  },
+  "supportText": {
+    "message": "FitPDF मुफ़्त और ओपन सोर्स है, इसमें न कोई विज्ञापन है, न ट्रैकिंग। अगर इससे आपका समय बचता है, तो आप इसके विकास में मदद कर सकते हैं।"
+  },
+  "buyCoffee": {
+    "message": "मुझे एक कॉफ़ी पिलाएं"
+  },
+  "supportLink": {
+    "message": "GitHub पर स्पॉन्सर करें"
+  },
+  "starGithub": {
+    "message": "GitHub पर स्टार दें"
+  },
+  "moreFromDeveloper": {
+    "message": "डेवलपर की दूसरी चीज़ें"
+  },
+  "version": {
+    "message": "वर्शन $VERSION$",
+    "placeholders": {
+      "version": {
+        "content": "$1",
+        "example": "1.0.0"
+      }
+    }
+  },
+  "sourceCode": {
+    "message": "सोर्स कोड"
+  },
+  "reportProblem": {
+    "message": "समस्या की शिकायत करें"
+  }
+}

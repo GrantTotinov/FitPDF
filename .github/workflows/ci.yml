@@ -23,3 +23,5 @@ jobs:
       # Test files are made on the spot, no outside traffic.
       - run: pnpm exec playwright install --with-deps chromium
       - run: pnpm e2e
+      # Firefox comes preinstalled on GitHub's Ubuntu runners.
+      - run: pnpm e2e:firefox
