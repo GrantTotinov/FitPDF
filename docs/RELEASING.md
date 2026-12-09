@@ -17,7 +17,7 @@ If `store/icon.svg` or the UI changed, run `pnpm store:assets` and commit `publi
 
 Use the files from the GitHub release and `store/`. Store images are in `store/assets/` (see `store/assets.md`), listing texts in `store/listing/<locale>.md`, privacy answers and reviewer notes in `store/privacy.md`.
 
-- **Chrome Web Store** (https://chrome.google.com/webstore/devconsole): New item, upload `fitpdf-<version>-chrome.zip`. Fill Store listing (English plus the other locales), Privacy practices (single purpose, permission justification, no data collected, privacy policy URL), and submit. Category: Tools (TODO(verify): "Productivity > Tools" in the current dashboard).
+- **Chrome Web Store** (https://chrome.google.com/webstore/devconsole): New item, upload `fitpdf-<version>-chrome.zip`. Fill Store listing (English plus the other locales), Privacy practices (single purpose, permission justification, no data collected, privacy policy URL), and submit. Category: Tools. Language: English. Homepage URL: the repository; support URL: its Issues page. Distribution: free, public, all regions. Test instructions: none needed (no account or login).
 - **Microsoft Edge Add-ons** (https://partner.microsoft.com/dashboard/microsoftedge): New extension, upload `fitpdf-<version>-edge.zip`, same texts, logo `edge-logo-300.png`.
 - **Firefox Add-ons** (https://addons.mozilla.org/developers/): Submit a new add-on, listed, upload `fitpdf-<version>-firefox.zip`. When asked for source code, upload `fitpdf-<version>-sources.zip` and paste the reviewer notes from `store/privacy.md`. Choose Firefox only (Android is not tested yet). Ask for the slug `fitpdf`: `src/lib/links.ts` builds the review link from it (`AMO_SLUG`).
 
